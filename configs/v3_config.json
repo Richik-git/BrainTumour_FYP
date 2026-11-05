@@ -1,0 +1,24 @@
+{
+  "experiment": "V3",
+  "architecture": "AttentionResidualUNet3D",
+  "base_channels": 12,
+  "input_channels": 4,
+  "output_classes": 4,
+  "patch_size": [
+    64,
+    64,
+    64
+  ],
+  "epochs": 50,
+  "per_gpu_batch_size": 1,
+  "samples_per_patient": 2,
+  "distributed_world_size": 2,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "weight_decay": 1e-05,
+  "mixed_precision": "FP16",
+  "validation_stride": 32,
+  "validation_interval_epochs": 5,
+  "best_epoch": 50,
+  "best_validation_mean_tumor_dice": 0.6973220853850713
+}

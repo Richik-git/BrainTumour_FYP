@@ -1,0 +1,86 @@
+[
+  {
+    "path": "README.md",
+    "size_bytes": 3454
+  },
+  {
+    "path": "README_KAGGLE.md",
+    "size_bytes": 5913
+  },
+  {
+    "path": "configs/v3_config.json",
+    "size_bytes": 530
+  },
+  {
+    "path": "data/splits/create_split.py",
+    "size_bytes": 928
+  },
+  {
+    "path": "data/splits/split.json",
+    "size_bytes": 8773
+  },
+  {
+    "path": "notebooks/01_dataset_exploration.ipynb",
+    "size_bytes": 1291822
+  },
+  {
+    "path": "notebooks/02_preprocessing.ipynb",
+    "size_bytes": 8296
+  },
+  {
+    "path": "notebooks/03_v3_training_and_evaluation.ipynb",
+    "size_bytes": 8426
+  },
+  {
+    "path": "outputs/experiment_v3/best_model.pth",
+    "size_bytes": 9763493
+  },
+  {
+    "path": "outputs/experiment_v3/training_history.json",
+    "size_bytes": 4159
+  },
+  {
+    "path": "outputs/experiment_v3/validation_metrics_per_patient.csv",
+    "size_bytes": 30050
+  },
+  {
+    "path": "outputs/experiment_v3/validation_summary.json",
+    "size_bytes": 895
+  },
+  {
+    "path": "requirements.txt",
+    "size_bytes": 36
+  },
+  {
+    "path": "src/__init__.py",
+    "size_bytes": 0
+  },
+  {
+    "path": "src/cache_dataset.py",
+    "size_bytes": 2077
+  },
+  {
+    "path": "src/dataset_v3.py",
+    "size_bytes": 3609
+  },
+  {
+    "path": "src/evaluate.py",
+    "size_bytes": 5234
+  },
+  {
+    "path": "src/losses_v3.py",
+    "size_bytes": 3181
+  },
+  {
+    "path": "src/model_v3.py",
+    "size_bytes": 4186
+  },
+  {
+    "path": "src/preprocessing.py",
+    "size_bytes": 2603
+  },
+  {
+    "path": "src/train_ddp.py",
+    "size_bytes": 11311
+  }
+]

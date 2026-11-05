@@ -1,0 +1,93 @@
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ==============================
+# Virtual Environments
+# ==============================
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ==============================
+# IDEs and Editors
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# OS Files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Logs and Temporary Files
+# ==============================
+*.log
+logs/
+*.tmp
+temp/
+
+# ==============================
+# Machine Learning Outputs
+# ==============================
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Training logs and experiment tracking
+runs/
+wandb/
+mlruns/
+tensorboard/
+lightning_logs/
+
+# Generated predictions and visualizations
+predictions/
+outputs/
+results/
+*.nii
+*.nii.gz
+*.npy
+*.npz
+*.pkl
+
+# ==============================
+# Dataset
+# ==============================
+data/raw/
+data/processed/
+
+# ==============================
+# Python Environment Files
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Build / Distribution
+# ==============================
+build/
+dist/
+*.egg-info/
