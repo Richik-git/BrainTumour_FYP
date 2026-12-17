@@ -1,0 +1,93 @@
+{
+  "experiment": "V3_REGION",
+  "description": "V3 baseline retraining using the deduplicated dataset with unchanged architecture and training methodology.",
+  "dataset": {
+    "cache_directory": "data/processed/patients_clean",
+    "split_path": "data/splits/split_clean.json",
+    "training_samples": 373,
+    "validation_samples": 91,
+    "total_samples": 464,
+    "dataset_version": "patients_clean_v1",
+    "manifest_path": "data/manifests/patients_clean_manifest.json",
+    "split_sha256": "e72beff3c86544455b8e3be12f32f98caaea9743a36f343d16873ecaea4b1b51",
+    "manifest_sha256": "5853bd92c83342bde61ca680294bd73262b97d9f3e7402cf5267199b36461c21"
+  },
+  "model": {
+    "architecture": "AttentionResidualUNet3D",
+    "input_channels": 4,
+    "output_classes": 4,
+    "base_channels": 12
+  },
+  "sampling": {
+    "patch_size": [
+      64,
+      64,
+      64
+    ],
+    "samples_per_patient": 2,
+    "tumor_aware_probability": 0.85,
+    "class_selection": "uniform_among_present_classes",
+    "augmentation_enabled": true
+  },
+  "loss": {
+    "name": "DeepSupervisionRegionTverskyCE",
+    "ce_class_weights": [
+      0.35,
+      1.0,
+      1.5,
+      1.25
+    ],
+    "tversky_class_weights": [
+      1.0,
+      1.5,
+      1.0
+    ],
+    "alpha": 0.4,
+    "beta": 0.6,
+    "smooth": 1e-05,
+    "aux_half_weight": 0.3,
+    "aux_quarter_weight": 0.15,
+    "region_loss_weight": 0.5,
+    "region_weights": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "training": {
+    "epochs": 50,
+    "per_gpu_batch_size": 1,
+    "world_size": 2,
+    "workers_per_gpu": 2,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 1e-05,
+    "scheduler": "CosineAnnealingLR",
+    "minimum_learning_rate": 1e-06,
+    "gradient_clip_norm": 5.0,
+    "mixed_precision": "FP16",
+    "seed": 42,
+    "early_stopping_patience": 4,
+    "initialization": "random"
+  },
+  "validation": {
+    "interval_epochs": 5,
+    "validate_first_epoch": true,
+    "validate_final_epoch": true,
+    "patch_size": [
+      64,
+      64,
+      64
+    ],
+    "stride": 32,
+    "blending": "uniform_logit_averaging",
+    "checkpoint_metric": "mean_tumor_dice",
+    "absent_class_policy": "exclude_from_dice_average"
+  },
+  "output": {
+    "directory": "outputs/experiment_v3_region",
+    "best_checkpoint": "best_model.pth",
+    "latest_checkpoint": "last_checkpoint.pth",
+    "history": "training_history.json"
+  }
+}

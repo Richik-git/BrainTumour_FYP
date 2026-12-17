@@ -1,0 +1,3263 @@
+{
+    "dataset_version": "patients_clean_v1",
+    "created_at_utc": "2026-12-10T21:55:49.124464+00:00",
+    "source_dataset": "Medical Segmentation Decathlon Task01_BrainTumour",
+    "original_samples": 484,
+    "retained_samples": 464,
+    "excluded_samples": 20,
+    "training_samples": 373,
+    "validation_samples": 91,
+    "total_size_bytes": 4596068124,
+    "split_sha256": "e72beff3c86544455b8e3be12f32f98caaea9743a36f343d16873ecaea4b1b51",
+    "checksum_algorithm": "SHA-256",
+    "files": [
+        {
+            "patient_id": "BRATS_001",
+            "filename": "BRATS_001.npz",
+            "split": "train",
+            "size_bytes": 10606499,
+            "sha256": "d3427e21b9cabffe53c4a09662b9cfc85e29813f73241f085af415807bcc01b8"
+        },
+        {
+            "patient_id": "BRATS_002",
+            "filename": "BRATS_002.npz",
+            "split": "train",
+            "size_bytes": 11281564,
+            "sha256": "b925f739c164bfcd74d79ff0c4b812ce17fc5937cac7a1fac6087c10a970869f"
+        },
+        {
+            "patient_id": "BRATS_003",
+            "filename": "BRATS_003.npz",
+            "split": "train",
+            "size_bytes": 12386314,
+            "sha256": "f66e7338f88d9579ff1e297bda65df0c954b557197d7b1f4cacab605790630c2"
+        },
+        {
+            "patient_id": "BRATS_004",
+            "filename": "BRATS_004.npz",
+            "split": "train",
+            "size_bytes": 8971657,
+            "sha256": "64d532dbffea7d58dbb7260a539946a5b0ded5319980f6c3bf49f89ba25e5acc"
+        },
+        {
+            "patient_id": "BRATS_005",
+            "filename": "BRATS_005.npz",
+            "split": "validation",
+            "size_bytes": 10828554,
+            "sha256": "c151b21bff30d95a8016d622d311745f20f06f447fb49881a4e3f8fc39f53fb0"
+        },
+        {
+            "patient_id": "BRATS_006",
+            "filename": "BRATS_006.npz",
+            "split": "train",
+            "size_bytes": 10621520,
+            "sha256": "25a3972e22dda348351aedcf26857dfc0be3f8e11803c2f0fc1e2f87d213e5a7"
+        },
+        {
+            "patient_id": "BRATS_007",
+            "filename": "BRATS_007.npz",
+            "split": "validation",
+            "size_bytes": 11536852,
+            "sha256": "cd97f419ecd158bb7c39f7fed2994cfd71a0d3b929b79a71b28613e41a0a0e36"
+        },
+        {
+            "patient_id": "BRATS_009",
+            "filename": "BRATS_009.npz",
+            "split": "train",
+            "size_bytes": 9035440,
+            "sha256": "cc0ec1051a146c27afd1a5907dd1827834ca2823fa258b83facfb51b1206427c"
+        },
+        {
+            "patient_id": "BRATS_010",
+            "filename": "BRATS_010.npz",
+            "split": "train",
+            "size_bytes": 11149533,
+            "sha256": "c562eacb624d05b5a07722c7507759183fe7e723c9917d50ddf8aafd5d0b3cce"
+        },
+        {
+            "patient_id": "BRATS_011",
+            "filename": "BRATS_011.npz",
+            "split": "train",
+            "size_bytes": 9798320,
+            "sha256": "fc425e500cb22b910133abcaf7a404c6c71940cb1516d1414fb8c88367e84078"
+        },
+        {
+            "patient_id": "BRATS_012",
+            "filename": "BRATS_012.npz",
+            "split": "validation",
+            "size_bytes": 11046743,
+            "sha256": "8ead24cb7fe87b8f68ae260247d5cec0e3dba975ba99ed14b41556381930de1f"
+        },
+        {
+            "patient_id": "BRATS_013",
+            "filename": "BRATS_013.npz",
+            "split": "train",
+            "size_bytes": 10769670,
+            "sha256": "8f091b6345566c4f3bafe22cbcbdd31d6ca2fd48d937bc8f789e4361072055ff"
+        },
+        {
+            "patient_id": "BRATS_014",
+            "filename": "BRATS_014.npz",
+            "split": "train",
+            "size_bytes": 11690298,
+            "sha256": "9c4f95d36a372653628724060accd739121bb5e0a8c1bc4be75e4cc36ae63dcc"
+        },
+        {
+            "patient_id": "BRATS_015",
+            "filename": "BRATS_015.npz",
+            "split": "train",
+            "size_bytes": 12143630,
+            "sha256": "3f9c76ecabff1b75f3e1e844dbda91d1002dc3c524434757dc7c548d8c58ccdb"
+        },
+        {
+            "patient_id": "BRATS_016",
+            "filename": "BRATS_016.npz",
+            "split": "train",
+            "size_bytes": 9921536,
+            "sha256": "6ef28517b1ecf9baba601865a661d46f4ca8053d8bd8a065fc5ba693ed612f23"
+        },
+        {
+            "patient_id": "BRATS_017",
+            "filename": "BRATS_017.npz",
+            "split": "train",
+            "size_bytes": 8256326,
+            "sha256": "70f31d1c27c0c9a091f27b780db2a469658514f8a2f2b69ed22159d613bb5096"
+        },
+        {
+            "patient_id": "BRATS_018",
+            "filename": "BRATS_018.npz",
+            "split": "train",
+            "size_bytes": 9699223,
+            "sha256": "3aa4e16688f5b502bc8b277063ba3b823ca753135725f9bfba8866cae91450e2"
+        },
+        {
+            "patient_id": "BRATS_019",
+            "filename": "BRATS_019.npz",
+            "split": "train",
+            "size_bytes": 9461707,
+            "sha256": "4efc69262461924428cb09f67f135be374e51f3a6c5ef8c3108e2b7970517d2d"
+        },
+        {
+            "patient_id": "BRATS_020",
+            "filename": "BRATS_020.npz",
+            "split": "train",
+            "size_bytes": 9548265,
+            "sha256": "d8bff146c8e5d35fae66e43c2e311559999224c8341a317e1dfd58973a36eff3"
+        },
+        {
+            "patient_id": "BRATS_021",
+            "filename": "BRATS_021.npz",
+            "split": "train",
+            "size_bytes": 8819305,
+            "sha256": "07989a1732b9b9e16be22e0c5c720b21035236036e4ca5777fda6591b7053e10"
+        },
+        {
+            "patient_id": "BRATS_022",
+            "filename": "BRATS_022.npz",
+            "split": "validation",
+            "size_bytes": 9552469,
+            "sha256": "cb9a290b02442dd8f0b3706adeddab9e84f868b730aa8f5b5570aee9b2d39870"
+        },
+        {
+            "patient_id": "BRATS_023",
+            "filename": "BRATS_023.npz",
+            "split": "train",
+            "size_bytes": 10957872,
+            "sha256": "24c93b4e38f9f27b40ecea1731350f71193e8d3b95653e55a0e0a69e774e3bef"
+        },
+        {
+            "patient_id": "BRATS_024",
+            "filename": "BRATS_024.npz",
+            "split": "train",
+            "size_bytes": 10254138,
+            "sha256": "454feec1121344834a9955582e04c363e3ff7ed520577169d2e22b237bc085dc"
+        },
+        {
+            "patient_id": "BRATS_025",
+            "filename": "BRATS_025.npz",
+            "split": "train",
+            "size_bytes": 9658943,
+            "sha256": "d0a4a3d4266c559fd109135f17ae00b246f6bf6f5d360e0a636c5a8f5c9ff9d4"
+        },
+        {
+            "patient_id": "BRATS_026",
+            "filename": "BRATS_026.npz",
+            "split": "train",
+            "size_bytes": 7647147,
+            "sha256": "b7634a5716ba40cc9a5f2ee31537da0eb73855d682607e7ba267797cbedec17c"
+        },
+        {
+            "patient_id": "BRATS_027",
+            "filename": "BRATS_027.npz",
+            "split": "validation",
+            "size_bytes": 8458779,
+            "sha256": "0ce75c9f4dae49271e5518134e968f6e8fba43831606dcc5ed9d2edb8769ba67"
+        },
+        {
+            "patient_id": "BRATS_028",
+            "filename": "BRATS_028.npz",
+            "split": "train",
+            "size_bytes": 8577783,
+            "sha256": "9ab08c39d38113bf25ccbdc5eff816fc469e7af497d8647a1b7d93ca9ab804d4"
+        },
+        {
+            "patient_id": "BRATS_029",
+            "filename": "BRATS_029.npz",
+            "split": "train",
+            "size_bytes": 8972366,
+            "sha256": "d0f2170ea9a10c086216ac741dea8c90c86b824da07c2cb11a4ca0ae16131600"
+        },
+        {
+            "patient_id": "BRATS_030",
+            "filename": "BRATS_030.npz",
+            "split": "train",
+            "size_bytes": 8301816,
+            "sha256": "2bc8b040037ebe733ac1765edde0a1ffb15bdd4b6dd7a8bbdedf2637c664236f"
+        },
+        {
+            "patient_id": "BRATS_031",
+            "filename": "BRATS_031.npz",
+            "split": "train",
+            "size_bytes": 10578992,
+            "sha256": "353731d817d3749e3df1b7242bf97d9cb122c6583a98a47198d7c298fda6ce21"
+        },
+        {
+            "patient_id": "BRATS_032",
+            "filename": "BRATS_032.npz",
+            "split": "train",
+            "size_bytes": 9522861,
+            "sha256": "7f7263e90558a7150ffc56328e930cbce32dd6fcd37bc86a478d82ed37f78bfa"
+        },
+        {
+            "patient_id": "BRATS_033",
+            "filename": "BRATS_033.npz",
+            "split": "train",
+            "size_bytes": 9617699,
+            "sha256": "6d0fcc26324239be850bdcf89a588c7b851fd8f78d9603fddce889decf949729"
+        },
+        {
+            "patient_id": "BRATS_034",
+            "filename": "BRATS_034.npz",
+            "split": "train",
+            "size_bytes": 9943512,
+            "sha256": "e77f52b64d41aa77049577aa62f4d48799cabef32cb2d1dfb166e93a845ea24a"
+        },
+        {
+            "patient_id": "BRATS_035",
+            "filename": "BRATS_035.npz",
+            "split": "train",
+            "size_bytes": 9325156,
+            "sha256": "75848cee491f1dbe7690a81a57f6e4b3f4a424c2a0d7d9c80cde8af7383d57af"
+        },
+        {
+            "patient_id": "BRATS_036",
+            "filename": "BRATS_036.npz",
+            "split": "train",
+            "size_bytes": 8155598,
+            "sha256": "69df8aaabcabe99a7fac34f6956dc455d74efc3896ac323c9d3098b57bdbbeee"
+        },
+        {
+            "patient_id": "BRATS_037",
+            "filename": "BRATS_037.npz",
+            "split": "train",
+            "size_bytes": 10665957,
+            "sha256": "a410c27ac0064b2688abd67f7dd2cc53ad064f2eeb7c1169ebb4f3d89f8725c2"
+        },
+        {
+            "patient_id": "BRATS_038",
+            "filename": "BRATS_038.npz",
+            "split": "validation",
+            "size_bytes": 9307245,
+            "sha256": "3d89f29674249dfc4575ecf46d60512672ab37575e06c4a39a0f682f176a7ce6"
+        },
+        {
+            "patient_id": "BRATS_039",
+            "filename": "BRATS_039.npz",
+            "split": "train",
+            "size_bytes": 8354104,
+            "sha256": "2a1328a9cdb193008165741916df45feaed9d005a83beed3db691cd4ecacaec0"
+        },
+        {
+            "patient_id": "BRATS_040",
+            "filename": "BRATS_040.npz",
+            "split": "train",
+            "size_bytes": 7685029,
+            "sha256": "de86a50796365620db3b36cfd84b618ff1ea7c1b3e674b3f845ece6cd2648f19"
+        },
+        {
+            "patient_id": "BRATS_041",
+            "filename": "BRATS_041.npz",
+            "split": "train",
+            "size_bytes": 9593599,
+            "sha256": "7589fbc9ebc8988020fd9767437cbdc1e8696671596eed502c80f92136a1a3ca"
+        },
+        {
+            "patient_id": "BRATS_042",
+            "filename": "BRATS_042.npz",
+            "split": "validation",
+            "size_bytes": 9069391,
+            "sha256": "a7d492a2c82b1b8d69b65b0ca37f5554ea535216a54b1ba311e1a2c052ca562d"
+        },
+        {
+            "patient_id": "BRATS_043",
+            "filename": "BRATS_043.npz",
+            "split": "train",
+            "size_bytes": 10907247,
+            "sha256": "ae836c328eda442ade3913cafbc5887ab65375a5f6e4c4d2a06d1c8f5bdb2747"
+        },
+        {
+            "patient_id": "BRATS_044",
+            "filename": "BRATS_044.npz",
+            "split": "train",
+            "size_bytes": 8860757,
+            "sha256": "04e98071fab9eff30b83bda551d0808c0ec2cfabaae2cb0268062bb1134ac52f"
+        },
+        {
+            "patient_id": "BRATS_045",
+            "filename": "BRATS_045.npz",
+            "split": "train",
+            "size_bytes": 10004080,
+            "sha256": "57d51e35bfd5161c4fe56395ab35c8ff1a8ed35be1c5900624638957ef65259c"
+        },
+        {
+            "patient_id": "BRATS_046",
+            "filename": "BRATS_046.npz",
+            "split": "validation",
+            "size_bytes": 9071546,
+            "sha256": "e285e8570bbf84d1962dcd9ccdf379d78694957062976ae1ef590d63d4ff7f3b"
+        },
+        {
+            "patient_id": "BRATS_047",
+            "filename": "BRATS_047.npz",
+            "split": "train",
+            "size_bytes": 9687673,
+            "sha256": "f16289b213e6cde637e4c396d771fe0f4409f2b300b0e37e3be523b5c710d5ca"
+        },
+        {
+            "patient_id": "BRATS_048",
+            "filename": "BRATS_048.npz",
+            "split": "train",
+            "size_bytes": 9456777,
+            "sha256": "3e9ae4b3f8685e6e098978ce4a175953695f2ebfdbf7bd007f7f957b2c253537"
+        },
+        {
+            "patient_id": "BRATS_049",
+            "filename": "BRATS_049.npz",
+            "split": "train",
+            "size_bytes": 10047159,
+            "sha256": "5ea43cd046e0ad77b5c7dfc17a125eb021d0c1af007d5aa3e518554642cd254f"
+        },
+        {
+            "patient_id": "BRATS_050",
+            "filename": "BRATS_050.npz",
+            "split": "train",
+            "size_bytes": 9068300,
+            "sha256": "f345cbcb6a0f1a1593de26eecdcc3ce17bf43b053da640b3b5f37d5d1b30e7c5"
+        },
+        {
+            "patient_id": "BRATS_051",
+            "filename": "BRATS_051.npz",
+            "split": "validation",
+            "size_bytes": 8613289,
+            "sha256": "488f85156999b2d073112dba1e0f084d174d8f923d2c39a740d2b2fda0cfe05d"
+        },
+        {
+            "patient_id": "BRATS_052",
+            "filename": "BRATS_052.npz",
+            "split": "train",
+            "size_bytes": 8819762,
+            "sha256": "9865cb6bca4c3d6ddb7b3b8bdf4f30f4cf23df947f0cc167547e6969745ef3e5"
+        },
+        {
+            "patient_id": "BRATS_053",
+            "filename": "BRATS_053.npz",
+            "split": "train",
+            "size_bytes": 8372511,
+            "sha256": "9f8f0f678145daa461c795adc5db2ff0c42ae360218934ae02cfa03a1282da24"
+        },
+        {
+            "patient_id": "BRATS_054",
+            "filename": "BRATS_054.npz",
+            "split": "validation",
+            "size_bytes": 8254172,
+            "sha256": "8d3e2fceea7d05ef486715aed568850c52058f3bfc9326fe7dceb3df9f725a5a"
+        },
+        {
+            "patient_id": "BRATS_055",
+            "filename": "BRATS_055.npz",
+            "split": "train",
+            "size_bytes": 8212873,
+            "sha256": "0bda3fa5eb2694acc3a6d714374638eea55da1f4d01f4fbde18e8d3c0c9e0d5c"
+        },
+        {
+            "patient_id": "BRATS_056",
+            "filename": "BRATS_056.npz",
+            "split": "train",
+            "size_bytes": 8447113,
+            "sha256": "5f61feeb0d0c3dce64c3acd915d8c5bf346f3ca5a0b55a9cf9e51f655c568616"
+        },
+        {
+            "patient_id": "BRATS_057",
+            "filename": "BRATS_057.npz",
+            "split": "train",
+            "size_bytes": 8010950,
+            "sha256": "15e86ee9b0bef87f68147a060315f179c7926329260dab7191cb0139334f14d1"
+        },
+        {
+            "patient_id": "BRATS_058",
+            "filename": "BRATS_058.npz",
+            "split": "train",
+            "size_bytes": 9134518,
+            "sha256": "a52ec5675e5fb0429ae1fce284e6451537e076130e9bdd8194c8f873edf18a44"
+        },
+        {
+            "patient_id": "BRATS_059",
+            "filename": "BRATS_059.npz",
+            "split": "train",
+            "size_bytes": 10318917,
+            "sha256": "bcdb5f6ab9a064ad1584b842fa3342bd16f4b77eec657f2203e21609cecfcfbe"
+        },
+        {
+            "patient_id": "BRATS_060",
+            "filename": "BRATS_060.npz",
+            "split": "validation",
+            "size_bytes": 10650683,
+            "sha256": "775e7c8aa86eb7eef8b2fe4f349f6b002e20a3bf27465cfe8068b0c28148798c"
+        },
+        {
+            "patient_id": "BRATS_061",
+            "filename": "BRATS_061.npz",
+            "split": "train",
+            "size_bytes": 9839270,
+            "sha256": "059944c67deaa48f86d009343ce23387b0154a637057ff6592c7564ff347cbef"
+        },
+        {
+            "patient_id": "BRATS_062",
+            "filename": "BRATS_062.npz",
+            "split": "train",
+            "size_bytes": 10874946,
+            "sha256": "65c0d300ad85ca022d3aeb00503d2bffbf4e341520adcdc2db0b759f5ac92b33"
+        },
+        {
+            "patient_id": "BRATS_063",
+            "filename": "BRATS_063.npz",
+            "split": "train",
+            "size_bytes": 10276105,
+            "sha256": "5ce8ec3a6ed4fb2f5fdcc7187950cc21f9883d34cba942074f22acb8b19833f1"
+        },
+        {
+            "patient_id": "BRATS_064",
+            "filename": "BRATS_064.npz",
+            "split": "train",
+            "size_bytes": 10295590,
+            "sha256": "ce169b9c2dec864a2676cf90e8f99149b92912763720efa60126d2f83b5de7a5"
+        },
+        {
+            "patient_id": "BRATS_065",
+            "filename": "BRATS_065.npz",
+            "split": "train",
+            "size_bytes": 12569593,
+            "sha256": "0f276a1e5e1a7aa2920ff410d48f5b2abe304f324737aed8df3d14fc8b170669"
+        },
+        {
+            "patient_id": "BRATS_066",
+            "filename": "BRATS_066.npz",
+            "split": "train",
+            "size_bytes": 13158344,
+            "sha256": "d93739566e555a30f485d4c22a06ef3194e8a3d7bfd2d98bcab704b5b804a7a7"
+        },
+        {
+            "patient_id": "BRATS_067",
+            "filename": "BRATS_067.npz",
+            "split": "train",
+            "size_bytes": 9303226,
+            "sha256": "3d9ac0501bd258f838fadb99880f5a840bebd347747af31bb79164c38f5741fb"
+        },
+        {
+            "patient_id": "BRATS_068",
+            "filename": "BRATS_068.npz",
+            "split": "train",
+            "size_bytes": 9178424,
+            "sha256": "a1b8a7b4bd9d5cc38434c4f325c596579a0d42d1c0019dcf940c3b0323583413"
+        },
+        {
+            "patient_id": "BRATS_069",
+            "filename": "BRATS_069.npz",
+            "split": "train",
+            "size_bytes": 9199485,
+            "sha256": "2950dbe08c69ed54a10fa91f8480697ce9d0596fdc808fa0ac862c72a48ee185"
+        },
+        {
+            "patient_id": "BRATS_070",
+            "filename": "BRATS_070.npz",
+            "split": "train",
+            "size_bytes": 9029680,
+            "sha256": "7fb9927fc357bb4517b3a7df7823cc07c3af33bff5d848b7fb1efa85b06c90d2"
+        },
+        {
+            "patient_id": "BRATS_071",
+            "filename": "BRATS_071.npz",
+            "split": "train",
+            "size_bytes": 9465931,
+            "sha256": "13265b88240d244cbb35b2e06296c2cf228a35874a5946fc86c67d1bd772747a"
+        },
+        {
+            "patient_id": "BRATS_072",
+            "filename": "BRATS_072.npz",
+            "split": "train",
+            "size_bytes": 9448363,
+            "sha256": "b5275877a0219e3d69c7106d52c36378e865cf895026a05f48ad053fb366a664"
+        },
+        {
+            "patient_id": "BRATS_073",
+            "filename": "BRATS_073.npz",
+            "split": "train",
+            "size_bytes": 9417432,
+            "sha256": "3327151c5f2720497bea963b9a9d84c49e7f9acc51f9a476c410364f671a7021"
+        },
+        {
+            "patient_id": "BRATS_074",
+            "filename": "BRATS_074.npz",
+            "split": "train",
+            "size_bytes": 9451768,
+            "sha256": "b9b900498d650b990f1cdc1781f4ce7e4145ac076623994a05353e2a1d981bfa"
+        },
+        {
+            "patient_id": "BRATS_075",
+            "filename": "BRATS_075.npz",
+            "split": "validation",
+            "size_bytes": 11247797,
+            "sha256": "11142d10e386b7122e2392846758cb6ffa7cdde1d8c1a207d6af8189b42ca28b"
+        },
+        {
+            "patient_id": "BRATS_076",
+            "filename": "BRATS_076.npz",
+            "split": "train",
+            "size_bytes": 8764337,
+            "sha256": "c1f850e993959f7dbc7a148a77c4d643e5691bb07e54ded3cf2da58d0456b43a"
+        },
+        {
+            "patient_id": "BRATS_077",
+            "filename": "BRATS_077.npz",
+            "split": "train",
+            "size_bytes": 9040083,
+            "sha256": "7fe682ba965dac0fa6c58e0aeecb70f421ce3a76939e1b6739c9055a5143ef65"
+        },
+        {
+            "patient_id": "BRATS_078",
+            "filename": "BRATS_078.npz",
+            "split": "validation",
+            "size_bytes": 8864102,
+            "sha256": "4eceff3f14570d60ef08cd87381fe0bb72bcadfa48ff2ac870e4cc6dcd765bf3"
+        },
+        {
+            "patient_id": "BRATS_079",
+            "filename": "BRATS_079.npz",
+            "split": "train",
+            "size_bytes": 10296282,
+            "sha256": "aaf6d37f241341ab95fb86b1e24cc0be10e81f0b42d3844303d962f0b0954715"
+        },
+        {
+            "patient_id": "BRATS_080",
+            "filename": "BRATS_080.npz",
+            "split": "train",
+            "size_bytes": 9684556,
+            "sha256": "49cd3ffe790fc7ad43c961874d76ced4211225cbc270eda2f07f7282852ff82d"
+        },
+        {
+            "patient_id": "BRATS_081",
+            "filename": "BRATS_081.npz",
+            "split": "train",
+            "size_bytes": 9890113,
+            "sha256": "1ffa9546272bd855c0ad54e58f198fbad04549dccea551d85b4de6d993c8b3a0"
+        },
+        {
+            "patient_id": "BRATS_082",
+            "filename": "BRATS_082.npz",
+            "split": "train",
+            "size_bytes": 10194832,
+            "sha256": "15f21a20bf52cbd1546b2c4804c8027252a9587946e7a81adfba98d011692bd4"
+        },
+        {
+            "patient_id": "BRATS_083",
+            "filename": "BRATS_083.npz",
+            "split": "train",
+            "size_bytes": 10222052,
+            "sha256": "6f7d93d1cde471d13fb15f46a46ffeb9d19760c8a549cd2d6ce021fa20bcb424"
+        },
+        {
+            "patient_id": "BRATS_084",
+            "filename": "BRATS_084.npz",
+            "split": "train",
+            "size_bytes": 8838976,
+            "sha256": "2d78fa285ef09d14d3c58a85ad703314f8638c131965acb1f849106c31a55ecd"
+        },
+        {
+            "patient_id": "BRATS_085",
+            "filename": "BRATS_085.npz",
+            "split": "train",
+            "size_bytes": 8343118,
+            "sha256": "ec0b3c8de27a067a604ee9130625e3f75ca9f3abf1768a204cdf88ab9317908f"
+        },
+        {
+            "patient_id": "BRATS_086",
+            "filename": "BRATS_086.npz",
+            "split": "train",
+            "size_bytes": 12039866,
+            "sha256": "1ea9b11ab6a459d22cafec8215bf0b96974716998f506424d449dca172a22752"
+        },
+        {
+            "patient_id": "BRATS_087",
+            "filename": "BRATS_087.npz",
+            "split": "train",
+            "size_bytes": 10745971,
+            "sha256": "146f185467b9b96fca9a9c049e164b0996cfa4935d4e0d2e5aa17242fee49a17"
+        },
+        {
+            "patient_id": "BRATS_088",
+            "filename": "BRATS_088.npz",
+            "split": "train",
+            "size_bytes": 11108296,
+            "sha256": "8bb23e93fdbf4d279031694753e0ac5be9a073f0d2568ac3adb5c9b64d330cc9"
+        },
+        {
+            "patient_id": "BRATS_089",
+            "filename": "BRATS_089.npz",
+            "split": "validation",
+            "size_bytes": 9303467,
+            "sha256": "f8df07dd36b94beefa0a89e0d54afd91a004c3b31df8e3d214ab9d373c5437b0"
+        },
+        {
+            "patient_id": "BRATS_090",
+            "filename": "BRATS_090.npz",
+            "split": "validation",
+            "size_bytes": 10481205,
+            "sha256": "0cf2e733375fde2c78aa7d06458999699b5cf8db7d39a8468b63993b5304acee"
+        },
+        {
+            "patient_id": "BRATS_091",
+            "filename": "BRATS_091.npz",
+            "split": "train",
+            "size_bytes": 10772331,
+            "sha256": "65636c9e5fddd57d156e9605a4215fd1e5489aa564f6ade055c25d2a3736a9e5"
+        },
+        {
+            "patient_id": "BRATS_092",
+            "filename": "BRATS_092.npz",
+            "split": "train",
+            "size_bytes": 9464197,
+            "sha256": "c8de5a6fe9e518b8e9199aeb0cadfcd0f39a601dce43fe4bcc727460bf4e3a27"
+        },
+        {
+            "patient_id": "BRATS_093",
+            "filename": "BRATS_093.npz",
+            "split": "validation",
+            "size_bytes": 9441191,
+            "sha256": "3b04ce0db7deee587100dd9d041ac70e776aa28dff6d5f67ec0e1fa64c478b86"
+        },
+        {
+            "patient_id": "BRATS_094",
+            "filename": "BRATS_094.npz",
+            "split": "validation",
+            "size_bytes": 11008644,
+            "sha256": "0801566149a11124ea5e78ab5dfe55fbe43e13a27e36428272e2b36a9dc9cc21"
+        },
+        {
+            "patient_id": "BRATS_095",
+            "filename": "BRATS_095.npz",
+            "split": "validation",
+            "size_bytes": 11419549,
+            "sha256": "259e78e58457e424089f42a3a2c920a01cbb09db5d71bade252a15d0d9d810bb"
+        },
+        {
+            "patient_id": "BRATS_096",
+            "filename": "BRATS_096.npz",
+            "split": "validation",
+            "size_bytes": 9387878,
+            "sha256": "e98df286c5820056cef31bd1befb6faf780dd3c88f5a82448ad9adffb6871408"
+        },
+        {
+            "patient_id": "BRATS_097",
+            "filename": "BRATS_097.npz",
+            "split": "validation",
+            "size_bytes": 10331587,
+            "sha256": "b2670c18f90be60cae1ede0266f8a842e9c5e7d9c2f8b3c0261b70a467c07179"
+        },
+        {
+            "patient_id": "BRATS_098",
+            "filename": "BRATS_098.npz",
+            "split": "train",
+            "size_bytes": 8223851,
+            "sha256": "1d8e5d3ffdce6e1eeab987429d7c6580e2ded44cc70970f93d9d2d9d57ac0c06"
+        },
+        {
+            "patient_id": "BRATS_099",
+            "filename": "BRATS_099.npz",
+            "split": "train",
+            "size_bytes": 9799518,
+            "sha256": "00ea0fd1b33176ee0957f95d0d4ec9b785bd7e8292a3194febfe41d917c26bbd"
+        },
+        {
+            "patient_id": "BRATS_100",
+            "filename": "BRATS_100.npz",
+            "split": "train",
+            "size_bytes": 9947643,
+            "sha256": "e5bbdadc672ff874594d2cb78506f70e41ef48661f257b74bebc3f2354e1d3c2"
+        },
+        {
+            "patient_id": "BRATS_101",
+            "filename": "BRATS_101.npz",
+            "split": "validation",
+            "size_bytes": 10023446,
+            "sha256": "c4bb41116f24665d35251372db1f357a149c19c06654d083b805ed2a187e331d"
+        },
+        {
+            "patient_id": "BRATS_102",
+            "filename": "BRATS_102.npz",
+            "split": "train",
+            "size_bytes": 9532735,
+            "sha256": "6e85549c95259dd304698bb7774c6c9163c010d2b1a036ab0c9b1112b1d61e81"
+        },
+        {
+            "patient_id": "BRATS_103",
+            "filename": "BRATS_103.npz",
+            "split": "train",
+            "size_bytes": 9422903,
+            "sha256": "1d4e3375b4cecccb90f5547bfb2aa0435fbb1b5b79f0473b712d5d6bdaf240b9"
+        },
+        {
+            "patient_id": "BRATS_104",
+            "filename": "BRATS_104.npz",
+            "split": "train",
+            "size_bytes": 9948239,
+            "sha256": "590922b0e4030aba221b2302d1d63d929a728fc6a9866db16582e1faeaeae999"
+        },
+        {
+            "patient_id": "BRATS_105",
+            "filename": "BRATS_105.npz",
+            "split": "train",
+            "size_bytes": 10108795,
+            "sha256": "776b6f355d14618d0950e940dbe385b33d1a3910988012bc361075d76f268e01"
+        },
+        {
+            "patient_id": "BRATS_106",
+            "filename": "BRATS_106.npz",
+            "split": "train",
+            "size_bytes": 10547498,
+            "sha256": "fb5ba9be29f4c4d653e5d768422f68b337d2051ba7ed72c9922ce58fcfe909bf"
+        },
+        {
+            "patient_id": "BRATS_107",
+            "filename": "BRATS_107.npz",
+            "split": "train",
+            "size_bytes": 9943673,
+            "sha256": "5864fb5a2c7a8767e8468125929308ff2d5b82f96a19ec8e24f0dfabc74ed6cf"
+        },
+        {
+            "patient_id": "BRATS_108",
+            "filename": "BRATS_108.npz",
+            "split": "train",
+            "size_bytes": 10357582,
+            "sha256": "fa229bd943d2d267066ea8032b51dc9404e7d4b5855d81ca15a64bc3308236b3"
+        },
+        {
+            "patient_id": "BRATS_109",
+            "filename": "BRATS_109.npz",
+            "split": "train",
+            "size_bytes": 8665409,
+            "sha256": "5dc11054e137b706bea0dfc57f1c962b73dde21693942e1e6f8177c3539a9dc0"
+        },
+        {
+            "patient_id": "BRATS_110",
+            "filename": "BRATS_110.npz",
+            "split": "validation",
+            "size_bytes": 11597738,
+            "sha256": "e6e453fd55dc154dff3c89bffbb95c7f29d6830b71f914776787fc43ae620d49"
+        },
+        {
+            "patient_id": "BRATS_111",
+            "filename": "BRATS_111.npz",
+            "split": "train",
+            "size_bytes": 10008258,
+            "sha256": "507c5c011a7681bd141bf10a5c00536307e52e3022a803e44ffffc8a54fcbac0"
+        },
+        {
+            "patient_id": "BRATS_112",
+            "filename": "BRATS_112.npz",
+            "split": "train",
+            "size_bytes": 9036069,
+            "sha256": "0225f62ecb42a09472941283bf4ba0250fdea7d0c8b3aecad1c21b9d16f825f7"
+        },
+        {
+            "patient_id": "BRATS_113",
+            "filename": "BRATS_113.npz",
+            "split": "train",
+            "size_bytes": 10609898,
+            "sha256": "d48a434de24794ce433297aa117b95387c2ff932262719337d5c7f37fc5ef266"
+        },
+        {
+            "patient_id": "BRATS_114",
+            "filename": "BRATS_114.npz",
+            "split": "train",
+            "size_bytes": 9892328,
+            "sha256": "dba355b3426447721db38bb433a99cfb9722abef0b9dd7ed39cd71ae5315cc7e"
+        },
+        {
+            "patient_id": "BRATS_115",
+            "filename": "BRATS_115.npz",
+            "split": "train",
+            "size_bytes": 9787512,
+            "sha256": "2a08e82c5bd7d532b6cb6d49bbb7c345fa68f90d1a13d0a46f0f2c793f793906"
+        },
+        {
+            "patient_id": "BRATS_116",
+            "filename": "BRATS_116.npz",
+            "split": "train",
+            "size_bytes": 9607662,
+            "sha256": "0e447f849d0c1c76db1924ac251d5286ca929b45e8b6c4e686848423633d8b70"
+        },
+        {
+            "patient_id": "BRATS_117",
+            "filename": "BRATS_117.npz",
+            "split": "train",
+            "size_bytes": 9797042,
+            "sha256": "113a811f937e9e24b5e718692b4d566c9a520df981a2f71f05c0eca08b097b19"
+        },
+        {
+            "patient_id": "BRATS_118",
+            "filename": "BRATS_118.npz",
+            "split": "train",
+            "size_bytes": 11129994,
+            "sha256": "7fa47ce3b0db767c9d03701b8a746ff00b71064dac79c735a32726ee203c6929"
+        },
+        {
+            "patient_id": "BRATS_119",
+            "filename": "BRATS_119.npz",
+            "split": "train",
+            "size_bytes": 11136473,
+            "sha256": "ff464e37f63adbcd553fd8c3ce930781117f5aff2ea0852649c4f7e5212ade82"
+        },
+        {
+            "patient_id": "BRATS_120",
+            "filename": "BRATS_120.npz",
+            "split": "train",
+            "size_bytes": 10556770,
+            "sha256": "e40f35314bbc38c7ebb50965562ec9364ef4691029c5aaa87e85d5c3dc49b101"
+        },
+        {
+            "patient_id": "BRATS_121",
+            "filename": "BRATS_121.npz",
+            "split": "validation",
+            "size_bytes": 10509369,
+            "sha256": "9b414d5118edf3bb5adc99c258815bdb92274879139c303f3b7dca20b39debc0"
+        },
+        {
+            "patient_id": "BRATS_122",
+            "filename": "BRATS_122.npz",
+            "split": "train",
+            "size_bytes": 10592996,
+            "sha256": "cd25c4ccbd57df8f94499229f17ec4e20dd99c2247381a4ec8cd41222eed7c5b"
+        },
+        {
+            "patient_id": "BRATS_123",
+            "filename": "BRATS_123.npz",
+            "split": "train",
+            "size_bytes": 10732188,
+            "sha256": "f1b30cc0c1fa787464ec3a602d4151ad0d61070a54ac5df88d8059201d845a03"
+        },
+        {
+            "patient_id": "BRATS_124",
+            "filename": "BRATS_124.npz",
+            "split": "train",
+            "size_bytes": 10670025,
+            "sha256": "e1d4394ddb8e4527a068be1712ac60efd6e2ed9f5df8dcac3fe268e42c8c100b"
+        },
+        {
+            "patient_id": "BRATS_125",
+            "filename": "BRATS_125.npz",
+            "split": "train",
+            "size_bytes": 10633744,
+            "sha256": "7a5518936f2f2e84d69f10aefa371c16e5f7a4f6ea74c5a80aa40cff58f4e728"
+        },
+        {
+            "patient_id": "BRATS_126",
+            "filename": "BRATS_126.npz",
+            "split": "train",
+            "size_bytes": 9550134,
+            "sha256": "3d1934b4e45379cc2fd3292981498a03b7fe739fdf473cc47e475ecd1c7fd1a9"
+        },
+        {
+            "patient_id": "BRATS_127",
+            "filename": "BRATS_127.npz",
+            "split": "train",
+            "size_bytes": 7487029,
+            "sha256": "deb68e628fb0cc3b04c3ed7e430bdf266e1d760992df942dfcfdc838604e7136"
+        },
+        {
+            "patient_id": "BRATS_128",
+            "filename": "BRATS_128.npz",
+            "split": "validation",
+            "size_bytes": 10340806,
+            "sha256": "b91ef4bba86ae0563c175285fdb03d6bf7c28a26b439d034959511b5ee9a2858"
+        },
+        {
+            "patient_id": "BRATS_129",
+            "filename": "BRATS_129.npz",
+            "split": "train",
+            "size_bytes": 9729595,
+            "sha256": "2a39adab5d6ec2ac977d3084119bfdb3cd47d8413a9f6df19a902930e0cbd76f"
+        },
+        {
+            "patient_id": "BRATS_130",
+            "filename": "BRATS_130.npz",
+            "split": "validation",
+            "size_bytes": 10209649,
+            "sha256": "034984cea00548a2590804c242caeeafc31b18c5134868d4a31d25c9f89e4f6b"
+        },
+        {
+            "patient_id": "BRATS_131",
+            "filename": "BRATS_131.npz",
+            "split": "train",
+            "size_bytes": 10143571,
+            "sha256": "28b3674a65459f85f7e27f0507967d572b86bab6376394a91ed520cb52672650"
+        },
+        {
+            "patient_id": "BRATS_132",
+            "filename": "BRATS_132.npz",
+            "split": "train",
+            "size_bytes": 8617465,
+            "sha256": "59883ecbc42d35c7718b8ea6a83690fa49435b4098062e73b4d519fab0c57fa9"
+        },
+        {
+            "patient_id": "BRATS_133",
+            "filename": "BRATS_133.npz",
+            "split": "train",
+            "size_bytes": 10280156,
+            "sha256": "c0aaabae0dbb03c94cd3af2b53f3598989be0ada259d5f21b57735a0e6c2d743"
+        },
+        {
+            "patient_id": "BRATS_134",
+            "filename": "BRATS_134.npz",
+            "split": "train",
+            "size_bytes": 10399107,
+            "sha256": "dabbf29f4124bea363ba94a247867fd94ef51ca8cbe6f68bf9e7580ab2aed7dd"
+        },
+        {
+            "patient_id": "BRATS_135",
+            "filename": "BRATS_135.npz",
+            "split": "train",
+            "size_bytes": 10153359,
+            "sha256": "a0f80b0fdc56a4b695e9a658c64a70d7c883466b6a1b019cd88dfbb5886ec9c2"
+        },
+        {
+            "patient_id": "BRATS_136",
+            "filename": "BRATS_136.npz",
+            "split": "train",
+            "size_bytes": 9159820,
+            "sha256": "f3574707180736858d0ccd8c3dbc80b6f3523fde631ded0cd32991c5c949e536"
+        },
+        {
+            "patient_id": "BRATS_137",
+            "filename": "BRATS_137.npz",
+            "split": "train",
+            "size_bytes": 10345246,
+            "sha256": "4ed4e0bc83e7c8b9c2cfd25f9a37f009877aeeb7bfb1e0d2ab3b316043f4928d"
+        },
+        {
+            "patient_id": "BRATS_138",
+            "filename": "BRATS_138.npz",
+            "split": "train",
+            "size_bytes": 10211741,
+            "sha256": "4610c5792c3b7e5e21ed72c13437ffaa966f704768b9890f7fc5fa81739085be"
+        },
+        {
+            "patient_id": "BRATS_139",
+            "filename": "BRATS_139.npz",
+            "split": "train",
+            "size_bytes": 10326272,
+            "sha256": "ffde4754c7be90181454e7e71b3e7b21a4f3c7487da45c796365fbb2a22c174e"
+        },
+        {
+            "patient_id": "BRATS_140",
+            "filename": "BRATS_140.npz",
+            "split": "train",
+            "size_bytes": 10329476,
+            "sha256": "f1725453a31df0b9342cf0a635359ce6f7c43c515e635bb747c374666f1067fd"
+        },
+        {
+            "patient_id": "BRATS_141",
+            "filename": "BRATS_141.npz",
+            "split": "train",
+            "size_bytes": 10369348,
+            "sha256": "eb6c2a499981ec5d2df6d23cd49a751a730ea36de9ec348548ff986a81c0ab61"
+        },
+        {
+            "patient_id": "BRATS_142",
+            "filename": "BRATS_142.npz",
+            "split": "validation",
+            "size_bytes": 9328147,
+            "sha256": "5efc6a743f05f540b3853f95e1b487a01cb054b0d3ce4d5559d12ddd23be8537"
+        },
+        {
+            "patient_id": "BRATS_143",
+            "filename": "BRATS_143.npz",
+            "split": "train",
+            "size_bytes": 8765522,
+            "sha256": "1340b52514c672b31d974d5689478d38b78ff18ddfc4aa3831ed1a8a17cd3970"
+        },
+        {
+            "patient_id": "BRATS_144",
+            "filename": "BRATS_144.npz",
+            "split": "validation",
+            "size_bytes": 9800004,
+            "sha256": "9f23e1bcf2e2545cd39c2a7aa0077034d1e4825f6a20a3010f975b0b8c0f010b"
+        },
+        {
+            "patient_id": "BRATS_145",
+            "filename": "BRATS_145.npz",
+            "split": "validation",
+            "size_bytes": 6419056,
+            "sha256": "2c92b67914bd0e8834ee3fe6a17e93e9b5bee2b787c992d9e9c79e3c88aa688d"
+        },
+        {
+            "patient_id": "BRATS_146",
+            "filename": "BRATS_146.npz",
+            "split": "validation",
+            "size_bytes": 11036900,
+            "sha256": "628310ae3095d0d71eb11c035935398d8dfa24eb06f3fe6568dcae8a1078f430"
+        },
+        {
+            "patient_id": "BRATS_147",
+            "filename": "BRATS_147.npz",
+            "split": "train",
+            "size_bytes": 9913980,
+            "sha256": "f6cbe27e4488b3dc3d1af818978b3c5c1d6b5064de1f2f7d58dd4ccb0a18702a"
+        },
+        {
+            "patient_id": "BRATS_148",
+            "filename": "BRATS_148.npz",
+            "split": "train",
+            "size_bytes": 9948258,
+            "sha256": "746d03155560640d236e463760e0a71a652caa43c5ca62fcbce5d7169e967eed"
+        },
+        {
+            "patient_id": "BRATS_149",
+            "filename": "BRATS_149.npz",
+            "split": "train",
+            "size_bytes": 10144171,
+            "sha256": "67431b40f4f7ae7b80e180ca368dfe1ff44f287ec8aa877a2603300b0c8fcad9"
+        },
+        {
+            "patient_id": "BRATS_150",
+            "filename": "BRATS_150.npz",
+            "split": "train",
+            "size_bytes": 10386968,
+            "sha256": "775ea318a73147e0b48e8e5df7d8437d3b3b8520b7d2e0bd99dc83b3adf475c5"
+        },
+        {
+            "patient_id": "BRATS_151",
+            "filename": "BRATS_151.npz",
+            "split": "train",
+            "size_bytes": 10586963,
+            "sha256": "765aaee9525283223cee3e1241e48c1e5d6b64cf211c2909de7c9e59aba8ce2c"
+        },
+        {
+            "patient_id": "BRATS_152",
+            "filename": "BRATS_152.npz",
+            "split": "train",
+            "size_bytes": 10698415,
+            "sha256": "dda23420c01a4ee24599e048d07503815e350adcafe37d388d8e1464d39e2190"
+        },
+        {
+            "patient_id": "BRATS_153",
+            "filename": "BRATS_153.npz",
+            "split": "train",
+            "size_bytes": 10478929,
+            "sha256": "729a2bae71ca6709139ddfb1e96db28ef627e4c1358c9319a0db6db76da69fcb"
+        },
+        {
+            "patient_id": "BRATS_154",
+            "filename": "BRATS_154.npz",
+            "split": "validation",
+            "size_bytes": 11531096,
+            "sha256": "81330e3dc9be4dfc938c6b7b9b23f6c83410709f7fd0e5bec4acbea1511a5251"
+        },
+        {
+            "patient_id": "BRATS_155",
+            "filename": "BRATS_155.npz",
+            "split": "validation",
+            "size_bytes": 10284671,
+            "sha256": "dfb6646547f32fd8d0dcb2a9cc068ac163336cb650865f127889b0ae795702a4"
+        },
+        {
+            "patient_id": "BRATS_156",
+            "filename": "BRATS_156.npz",
+            "split": "validation",
+            "size_bytes": 11398123,
+            "sha256": "611cb1eb05e3fb789035e8775ff6648868c125c9590f02d36875bd2e7f033d6d"
+        },
+        {
+            "patient_id": "BRATS_157",
+            "filename": "BRATS_157.npz",
+            "split": "validation",
+            "size_bytes": 11350449,
+            "sha256": "931867bb05c5376ddfc95fe62a4da1327410fffd23849dd89b0b30defe347110"
+        },
+        {
+            "patient_id": "BRATS_158",
+            "filename": "BRATS_158.npz",
+            "split": "train",
+            "size_bytes": 9746679,
+            "sha256": "4cefc4e9a80aefac83e3eb98cdedc75ba69f2e3f1ecfcbce048e4a9144c4a5e8"
+        },
+        {
+            "patient_id": "BRATS_159",
+            "filename": "BRATS_159.npz",
+            "split": "train",
+            "size_bytes": 9578729,
+            "sha256": "e1b07cba9c5582c58aba013116f71f7234ac32a14e86a81c651e05e78c810210"
+        },
+        {
+            "patient_id": "BRATS_160",
+            "filename": "BRATS_160.npz",
+            "split": "train",
+            "size_bytes": 9923582,
+            "sha256": "5eed0b1df5c077c249d6733d30dc96e1f227229dde8b91c9b4e4b737e5c05c45"
+        },
+        {
+            "patient_id": "BRATS_161",
+            "filename": "BRATS_161.npz",
+            "split": "train",
+            "size_bytes": 10333084,
+            "sha256": "6cd0d1e1392304e051a1652a9b430aa7424b51c25d0cfffe96f1028e7f7e4fa7"
+        },
+        {
+            "patient_id": "BRATS_162",
+            "filename": "BRATS_162.npz",
+            "split": "train",
+            "size_bytes": 10538766,
+            "sha256": "308f8bb90142ad0736d24f51f51e9d88d415b1c3fa489f6d6cc2a96b8873fdcd"
+        },
+        {
+            "patient_id": "BRATS_163",
+            "filename": "BRATS_163.npz",
+            "split": "validation",
+            "size_bytes": 9742045,
+            "sha256": "1a7feeddff63b62c947f687c2b63daf7218ff4fac587ddb40e506ecbf9d7160d"
+        },
+        {
+            "patient_id": "BRATS_164",
+            "filename": "BRATS_164.npz",
+            "split": "validation",
+            "size_bytes": 9105301,
+            "sha256": "aa945bcc27b9abd9baefada7edebdb2966573adc9d60e87c7b7cc4293b8aba1c"
+        },
+        {
+            "patient_id": "BRATS_165",
+            "filename": "BRATS_165.npz",
+            "split": "validation",
+            "size_bytes": 10280489,
+            "sha256": "b2abc3731e28cebcb07aad2ff3dd251231f017e56f0b2e5f44c1774b1ec8509b"
+        },
+        {
+            "patient_id": "BRATS_166",
+            "filename": "BRATS_166.npz",
+            "split": "train",
+            "size_bytes": 10153682,
+            "sha256": "6bcfe70d6cc2718c293eca466339a7c59594c35b507a3f096c87406b0c7691c9"
+        },
+        {
+            "patient_id": "BRATS_167",
+            "filename": "BRATS_167.npz",
+            "split": "train",
+            "size_bytes": 8865036,
+            "sha256": "73efe347d600bf282ef10bbf67891121aebfe93d7e8fc0573828b9da15d78b48"
+        },
+        {
+            "patient_id": "BRATS_168",
+            "filename": "BRATS_168.npz",
+            "split": "train",
+            "size_bytes": 9167678,
+            "sha256": "919a992cdccb7b230e7c9d582be66a12bd86b06f3d57c0db4410b4b3431fcfd8"
+        },
+        {
+            "patient_id": "BRATS_169",
+            "filename": "BRATS_169.npz",
+            "split": "train",
+            "size_bytes": 11165488,
+            "sha256": "eab19c80213262c07f7eedf5a8420d84f140af1370729cb6d98bff398b6ec3f7"
+        },
+        {
+            "patient_id": "BRATS_170",
+            "filename": "BRATS_170.npz",
+            "split": "train",
+            "size_bytes": 10567331,
+            "sha256": "183784ba32711d08efabc7f932b92bbd1eec609b0e33077348d40c4d8392a55c"
+        },
+        {
+            "patient_id": "BRATS_171",
+            "filename": "BRATS_171.npz",
+            "split": "validation",
+            "size_bytes": 11390096,
+            "sha256": "4c92a89c76e494b8d7f42e1dae34494732113b40fd65d6c2e41d2fca1b072f4e"
+        },
+        {
+            "patient_id": "BRATS_172",
+            "filename": "BRATS_172.npz",
+            "split": "train",
+            "size_bytes": 8655126,
+            "sha256": "e6e228f82c5599d75908aa3a2fa4362f7bd7a0d508a3dc85cfc195017fe4cd31"
+        },
+        {
+            "patient_id": "BRATS_173",
+            "filename": "BRATS_173.npz",
+            "split": "train",
+            "size_bytes": 10239802,
+            "sha256": "1b9658bae4f254b0663b2c66828fa56ccdb937af1a74844e5079d370673a798c"
+        },
+        {
+            "patient_id": "BRATS_174",
+            "filename": "BRATS_174.npz",
+            "split": "train",
+            "size_bytes": 9144496,
+            "sha256": "3f62a33af18ff7c0fb870b4be8bb3430c1d3987a3323b2db93b09c931b3068d9"
+        },
+        {
+            "patient_id": "BRATS_175",
+            "filename": "BRATS_175.npz",
+            "split": "train",
+            "size_bytes": 10113221,
+            "sha256": "32e20ef32f221138589c9a9c293f6aaa287d5b7396fdd6ccd9cc4c1b8cd28ac9"
+        },
+        {
+            "patient_id": "BRATS_176",
+            "filename": "BRATS_176.npz",
+            "split": "validation",
+            "size_bytes": 9904330,
+            "sha256": "5c40a33b0f4d061d237354785078e5053a6618b46719bcf6f5a7b7ed61fe9a12"
+        },
+        {
+            "patient_id": "BRATS_177",
+            "filename": "BRATS_177.npz",
+            "split": "train",
+            "size_bytes": 9956932,
+            "sha256": "f5eb8ee0e807126c1b7a8c64ba8526f50e17f437454623d49b601e3100f766b2"
+        },
+        {
+            "patient_id": "BRATS_178",
+            "filename": "BRATS_178.npz",
+            "split": "validation",
+            "size_bytes": 9956649,
+            "sha256": "a65be80a4c074c8a9a6ef6717fefc33e162a90120b7fae6d3accfc216ac0bb5f"
+        },
+        {
+            "patient_id": "BRATS_179",
+            "filename": "BRATS_179.npz",
+            "split": "validation",
+            "size_bytes": 9809134,
+            "sha256": "2fdef41af8eabe784f4ad0a9efd2a8e11db47474edd255d4b223b31390128353"
+        },
+        {
+            "patient_id": "BRATS_180",
+            "filename": "BRATS_180.npz",
+            "split": "validation",
+            "size_bytes": 10170565,
+            "sha256": "12b2c946bb86d14ee2b955639758aac255c8bb434c0f9e62b9c0843ef4cce467"
+        },
+        {
+            "patient_id": "BRATS_181",
+            "filename": "BRATS_181.npz",
+            "split": "validation",
+            "size_bytes": 10566480,
+            "sha256": "e1c4c0d706768bdb34933359285be95258a5f3b03f76cdb3d302cc6c6d061db9"
+        },
+        {
+            "patient_id": "BRATS_182",
+            "filename": "BRATS_182.npz",
+            "split": "train",
+            "size_bytes": 7624325,
+            "sha256": "d30f6dc88510db8b34060b20f1437a2b323a0961aca8e23c3f62c85014c2f510"
+        },
+        {
+            "patient_id": "BRATS_183",
+            "filename": "BRATS_183.npz",
+            "split": "validation",
+            "size_bytes": 9922241,
+            "sha256": "b4f2e69e46031b4c03b334fcdcea0b9b06512fa2ad10a6951643b7e077b063f9"
+        },
+        {
+            "patient_id": "BRATS_184",
+            "filename": "BRATS_184.npz",
+            "split": "train",
+            "size_bytes": 9889063,
+            "sha256": "05b6ac317bf05dcfb7dd8bbbc68609553eed08d33cc7c3026d9e5566d6aff2b0"
+        },
+        {
+            "patient_id": "BRATS_185",
+            "filename": "BRATS_185.npz",
+            "split": "validation",
+            "size_bytes": 9846030,
+            "sha256": "7de28964cfdbfd305baf2c7552bdf58b383f4c09a077d93f24b002366d8bdb48"
+        },
+        {
+            "patient_id": "BRATS_186",
+            "filename": "BRATS_186.npz",
+            "split": "train",
+            "size_bytes": 9823791,
+            "sha256": "27adc44be53bbc0b458d31d75164b95b85c03eff094bb6e7b48f4209150d3e6e"
+        },
+        {
+            "patient_id": "BRATS_187",
+            "filename": "BRATS_187.npz",
+            "split": "train",
+            "size_bytes": 9869676,
+            "sha256": "2706cae35733b0c93f03544e999bd7b99597f751d09f945b8e332d78bf4f405c"
+        },
+        {
+            "patient_id": "BRATS_188",
+            "filename": "BRATS_188.npz",
+            "split": "train",
+            "size_bytes": 9741557,
+            "sha256": "816dbf70d7a37b5a89a96de10accd2e3c0122c32a6a8ddbdf952ca33512c7a5c"
+        },
+        {
+            "patient_id": "BRATS_189",
+            "filename": "BRATS_189.npz",
+            "split": "train",
+            "size_bytes": 9954175,
+            "sha256": "0f7bf979883bb24722cb9e2cdcd20186956bdda938eaa78d091412689eb4da8c"
+        },
+        {
+            "patient_id": "BRATS_190",
+            "filename": "BRATS_190.npz",
+            "split": "train",
+            "size_bytes": 7782147,
+            "sha256": "9f40b9d616d541ed7b58704b5701562d8c8ecf499ae634546e9984daea96e3f0"
+        },
+        {
+            "patient_id": "BRATS_191",
+            "filename": "BRATS_191.npz",
+            "split": "validation",
+            "size_bytes": 8221752,
+            "sha256": "65927e38d36914abc64cc0fb943d7c16c36224597ab8c73f7f94b2e4e80113f0"
+        },
+        {
+            "patient_id": "BRATS_192",
+            "filename": "BRATS_192.npz",
+            "split": "train",
+            "size_bytes": 9270775,
+            "sha256": "b2a930f43ddee63476d188256f21ffd1e4c986c29ead4d8f7f2eeaace0eedc5d"
+        },
+        {
+            "patient_id": "BRATS_193",
+            "filename": "BRATS_193.npz",
+            "split": "validation",
+            "size_bytes": 9847293,
+            "sha256": "e96c4f236339bca161a7555e349075b67b7ecbc290ed9c3d94de5f1a890229ea"
+        },
+        {
+            "patient_id": "BRATS_194",
+            "filename": "BRATS_194.npz",
+            "split": "train",
+            "size_bytes": 9584122,
+            "sha256": "389afbd63484c8ce4e0c04a5345701186ecf76faf2dbe14db2fbbbaa429d1077"
+        },
+        {
+            "patient_id": "BRATS_195",
+            "filename": "BRATS_195.npz",
+            "split": "train",
+            "size_bytes": 10112535,
+            "sha256": "11e5cd8db0f20893a02e184c60a1204f1acf26fc085bdb0be0c492f9d5dfc141"
+        },
+        {
+            "patient_id": "BRATS_196",
+            "filename": "BRATS_196.npz",
+            "split": "train",
+            "size_bytes": 11171373,
+            "sha256": "3aae8cecce8c13b841fb7ccef739ad64ccc09be856eaf8331e1ed68d7b2f2942"
+        },
+        {
+            "patient_id": "BRATS_197",
+            "filename": "BRATS_197.npz",
+            "split": "validation",
+            "size_bytes": 10249621,
+            "sha256": "08958d2f605c832a80baa72fa26e9dd481dc444abb74b7092d0d9c5fded19206"
+        },
+        {
+            "patient_id": "BRATS_198",
+            "filename": "BRATS_198.npz",
+            "split": "train",
+            "size_bytes": 10931510,
+            "sha256": "af89a11acf95f0e790bd9258bf52398481467a171b67b554cca5bb1bf557688e"
+        },
+        {
+            "patient_id": "BRATS_199",
+            "filename": "BRATS_199.npz",
+            "split": "train",
+            "size_bytes": 11244496,
+            "sha256": "f2f9b47c9e9316f761980d4d54cefa794e25918b7df4776ff8e7eb559594ac0f"
+        },
+        {
+            "patient_id": "BRATS_200",
+            "filename": "BRATS_200.npz",
+            "split": "validation",
+            "size_bytes": 9419329,
+            "sha256": "580aa1703d992cf9a8ab4731036d4cb6705121409b94dd4a565a611068fe8e5e"
+        },
+        {
+            "patient_id": "BRATS_201",
+            "filename": "BRATS_201.npz",
+            "split": "train",
+            "size_bytes": 9884891,
+            "sha256": "4e644285c527cbb1e8f2a0212b02ddd97f3332449a7272e16fecd7050602aeee"
+        },
+        {
+            "patient_id": "BRATS_202",
+            "filename": "BRATS_202.npz",
+            "split": "validation",
+            "size_bytes": 8982532,
+            "sha256": "becd3270b54f06c23a91eff19c18dbb40a8d4e6fe6e1cea3275d73fa4ffd9b66"
+        },
+        {
+            "patient_id": "BRATS_203",
+            "filename": "BRATS_203.npz",
+            "split": "train",
+            "size_bytes": 9076993,
+            "sha256": "89d4c291ad808c83fa4676f5d967a8044f86c0ae3380efeeff7d47a7bfe31067"
+        },
+        {
+            "patient_id": "BRATS_204",
+            "filename": "BRATS_204.npz",
+            "split": "validation",
+            "size_bytes": 9482555,
+            "sha256": "3785c1607dd902057151109531f51b6aaac54fe144be19167c5d1b312ce7cd2f"
+        },
+        {
+            "patient_id": "BRATS_205",
+            "filename": "BRATS_205.npz",
+            "split": "train",
+            "size_bytes": 9639540,
+            "sha256": "d8f2dc502114f58bc3cf6d27ab447a974391f696dc385e9a24224b7b28764693"
+        },
+        {
+            "patient_id": "BRATS_206",
+            "filename": "BRATS_206.npz",
+            "split": "train",
+            "size_bytes": 8984249,
+            "sha256": "f8111063e4dd861741144c14fc0a47b9f206a6e89679254ff6411bcd9d5bfcd2"
+        },
+        {
+            "patient_id": "BRATS_207",
+            "filename": "BRATS_207.npz",
+            "split": "train",
+            "size_bytes": 10190159,
+            "sha256": "874344955ee7e8f2bb4cbc947ae14fe6205f315c1386ae04418455214d37cc89"
+        },
+        {
+            "patient_id": "BRATS_208",
+            "filename": "BRATS_208.npz",
+            "split": "validation",
+            "size_bytes": 9306211,
+            "sha256": "6d2a7fc59b9dad5906839ba87c7b28fb474bb146b9daf839e5d87e0197f72fad"
+        },
+        {
+            "patient_id": "BRATS_209",
+            "filename": "BRATS_209.npz",
+            "split": "train",
+            "size_bytes": 10169617,
+            "sha256": "319f20b0998e4f4bac8000a652ed62f9febd91cebed95d3dad34f9861c26f1c5"
+        },
+        {
+            "patient_id": "BRATS_210",
+            "filename": "BRATS_210.npz",
+            "split": "train",
+            "size_bytes": 10115885,
+            "sha256": "ab7341cd32d668ae5a22f04396b08110fc3ae856fd50d5bc6e382e7ef8804338"
+        },
+        {
+            "patient_id": "BRATS_211",
+            "filename": "BRATS_211.npz",
+            "split": "validation",
+            "size_bytes": 10276645,
+            "sha256": "eeeb73b6481c13b6e8d874cd55b129608d33cc88745f596ee242d47ef4b653e6"
+        },
+        {
+            "patient_id": "BRATS_212",
+            "filename": "BRATS_212.npz",
+            "split": "validation",
+            "size_bytes": 10179785,
+            "sha256": "d4e693def1de189bd31b59708a877662bb0b713d2eda9916fc518d2990f85eab"
+        },
+        {
+            "patient_id": "BRATS_213",
+            "filename": "BRATS_213.npz",
+            "split": "train",
+            "size_bytes": 9469032,
+            "sha256": "186821e9d9e32fed042cde2679f7d2f289103fe069b5ba48b9fd0232ac8c5a90"
+        },
+        {
+            "patient_id": "BRATS_214",
+            "filename": "BRATS_214.npz",
+            "split": "train",
+            "size_bytes": 10167771,
+            "sha256": "8d9a0f763c9845e39a3302d891f9e421176c754e46f514c9042fc80066b35fc2"
+        },
+        {
+            "patient_id": "BRATS_215",
+            "filename": "BRATS_215.npz",
+            "split": "train",
+            "size_bytes": 10198998,
+            "sha256": "15da4d64d847889cf0775439945eb08de0e8d7534832bfb66a5fabe65e23c1dd"
+        },
+        {
+            "patient_id": "BRATS_216",
+            "filename": "BRATS_216.npz",
+            "split": "train",
+            "size_bytes": 10150329,
+            "sha256": "cf78a60c64337bb4e6501578a638a1144f150d6972d6529e6e38bff2ff60b616"
+        },
+        {
+            "patient_id": "BRATS_217",
+            "filename": "BRATS_217.npz",
+            "split": "train",
+            "size_bytes": 9994942,
+            "sha256": "eb4529b0982d34af43a4d7170a83fd8689eda687fa504b992d8e978e60fefcc8"
+        },
+        {
+            "patient_id": "BRATS_218",
+            "filename": "BRATS_218.npz",
+            "split": "validation",
+            "size_bytes": 11110132,
+            "sha256": "a70e27af6cfc50d0d9b0eb5fe89976209cadf8f17b42fc401f864c09bc157077"
+        },
+        {
+            "patient_id": "BRATS_219",
+            "filename": "BRATS_219.npz",
+            "split": "train",
+            "size_bytes": 8670295,
+            "sha256": "e91071704a2eff2479c61e8906fc866da493add1d904f7f6f0a99d6d1fc51e44"
+        },
+        {
+            "patient_id": "BRATS_220",
+            "filename": "BRATS_220.npz",
+            "split": "train",
+            "size_bytes": 10477580,
+            "sha256": "985717227996e8f2e83c57bf87c21eda45debace8ab257b439d24405b1327135"
+        },
+        {
+            "patient_id": "BRATS_221",
+            "filename": "BRATS_221.npz",
+            "split": "train",
+            "size_bytes": 11922886,
+            "sha256": "ba53029e8f39ceb013af0966abe2db0500f16fd2999640567b60f52d69cd527d"
+        },
+        {
+            "patient_id": "BRATS_222",
+            "filename": "BRATS_222.npz",
+            "split": "train",
+            "size_bytes": 9626239,
+            "sha256": "b42985e8798a9c834569349036ea8659c631d72e24041036be1a0ca513c74f60"
+        },
+        {
+            "patient_id": "BRATS_223",
+            "filename": "BRATS_223.npz",
+            "split": "train",
+            "size_bytes": 10336954,
+            "sha256": "2fdfefd4df879193d8ad126d3b2764a1b952af77d591693644bca741d260c245"
+        },
+        {
+            "patient_id": "BRATS_224",
+            "filename": "BRATS_224.npz",
+            "split": "validation",
+            "size_bytes": 9510929,
+            "sha256": "b5de9a8ff63c700eb70a2441fa035258e9e1457f656fe29af2bbc4c772707da3"
+        },
+        {
+            "patient_id": "BRATS_225",
+            "filename": "BRATS_225.npz",
+            "split": "train",
+            "size_bytes": 10769084,
+            "sha256": "dd3dcee81888b123384a16a02a2723d894f1f5d4a2b536b886baebc5b49d7fd3"
+        },
+        {
+            "patient_id": "BRATS_226",
+            "filename": "BRATS_226.npz",
+            "split": "train",
+            "size_bytes": 10846742,
+            "sha256": "0787605c4f04d11f01c403be5d9d3bd70c20f29606b2eb8c20c08da9c5867d2d"
+        },
+        {
+            "patient_id": "BRATS_227",
+            "filename": "BRATS_227.npz",
+            "split": "validation",
+            "size_bytes": 8879243,
+            "sha256": "89d0efbeb0bfb147f50f1d9fa3bee59017d0ca946eb1163e40b26ec1523cf1f4"
+        },
+        {
+            "patient_id": "BRATS_228",
+            "filename": "BRATS_228.npz",
+            "split": "validation",
+            "size_bytes": 8945695,
+            "sha256": "aaa1059b55bfc49ad8d8f1e950f03f2d57a18be50fbe65486e1bb69034316efa"
+        },
+        {
+            "patient_id": "BRATS_229",
+            "filename": "BRATS_229.npz",
+            "split": "validation",
+            "size_bytes": 8986937,
+            "sha256": "a0e773763390977383eb8c12c2ba3dccd61b94ad99f473fe7edea1ee78af65ec"
+        },
+        {
+            "patient_id": "BRATS_230",
+            "filename": "BRATS_230.npz",
+            "split": "train",
+            "size_bytes": 9817948,
+            "sha256": "10856096a402465c1efb49610f8afd0da36f09fd80f43e65fbb586b7049e4b06"
+        },
+        {
+            "patient_id": "BRATS_231",
+            "filename": "BRATS_231.npz",
+            "split": "train",
+            "size_bytes": 7600327,
+            "sha256": "7ab599dd71bbd7e3a3faa7387cd8648d89d7b4c406c0505beaf64e0b589dbc7c"
+        },
+        {
+            "patient_id": "BRATS_232",
+            "filename": "BRATS_232.npz",
+            "split": "train",
+            "size_bytes": 9399360,
+            "sha256": "5dc3aa41d1b7ba6a2995974ec852afeb6bc66e1471c87e478244241195e1434f"
+        },
+        {
+            "patient_id": "BRATS_233",
+            "filename": "BRATS_233.npz",
+            "split": "train",
+            "size_bytes": 10039747,
+            "sha256": "d6bc492a80048f9d1b91eb2fe3ce7ab755e36215b57927bc0b1fbb967e2ad613"
+        },
+        {
+            "patient_id": "BRATS_234",
+            "filename": "BRATS_234.npz",
+            "split": "validation",
+            "size_bytes": 9210397,
+            "sha256": "ee1012b83e4610b31e27cb0502f96aceb7536e450053ce9fe6759c3fda9ea269"
+        },
+        {
+            "patient_id": "BRATS_235",
+            "filename": "BRATS_235.npz",
+            "split": "train",
+            "size_bytes": 8345511,
+            "sha256": "ce0966a95ef7fbb70f866f4873f03e380e9546d19ac609c3a3216c8dc3867748"
+        },
+        {
+            "patient_id": "BRATS_236",
+            "filename": "BRATS_236.npz",
+            "split": "train",
+            "size_bytes": 10629446,
+            "sha256": "289c62a26ad298962c013d2666e2f3cbd78442aea9ee7a1c02890a30122b4359"
+        },
+        {
+            "patient_id": "BRATS_237",
+            "filename": "BRATS_237.npz",
+            "split": "train",
+            "size_bytes": 9518489,
+            "sha256": "171af731dc30130145e7349da016ac5bb023a4181dea88f19f103f63a6926210"
+        },
+        {
+            "patient_id": "BRATS_238",
+            "filename": "BRATS_238.npz",
+            "split": "validation",
+            "size_bytes": 9995672,
+            "sha256": "0da98e020a5574083ac4eacd56bace056ef13b7e079944e47f50309d3e1c2d53"
+        },
+        {
+            "patient_id": "BRATS_239",
+            "filename": "BRATS_239.npz",
+            "split": "validation",
+            "size_bytes": 9108985,
+            "sha256": "98a331c66450601008c30f3f256057e27517f3f784fc3f839960ec9a0f18654e"
+        },
+        {
+            "patient_id": "BRATS_240",
+            "filename": "BRATS_240.npz",
+            "split": "train",
+            "size_bytes": 9903893,
+            "sha256": "093e9f36ec553504070f9e1264360b23ff2c4c18e7266609f764b9d9eecbf7ac"
+        },
+        {
+            "patient_id": "BRATS_241",
+            "filename": "BRATS_241.npz",
+            "split": "train",
+            "size_bytes": 9691171,
+            "sha256": "4f531221d2798e22eb2f9e0113025d7a1a79d4d63e1324055d8af07d11bea3c2"
+        },
+        {
+            "patient_id": "BRATS_242",
+            "filename": "BRATS_242.npz",
+            "split": "train",
+            "size_bytes": 9348223,
+            "sha256": "19543f25ba61d0e64b1a188c9b5f5661ea75741a895c321aa7f0bfbf21424334"
+        },
+        {
+            "patient_id": "BRATS_243",
+            "filename": "BRATS_243.npz",
+            "split": "train",
+            "size_bytes": 10493957,
+            "sha256": "341fa0086694c2fda95fda8fc124695af678900b3ac897359c0ffce9af12106c"
+        },
+        {
+            "patient_id": "BRATS_244",
+            "filename": "BRATS_244.npz",
+            "split": "train",
+            "size_bytes": 10161022,
+            "sha256": "274679295789ba44d8d20710c28d1b60000c53c976cd7c9f7029f4e3894476bd"
+        },
+        {
+            "patient_id": "BRATS_245",
+            "filename": "BRATS_245.npz",
+            "split": "train",
+            "size_bytes": 10451839,
+            "sha256": "2fbfdea966d7e6d3660bfee71105b325d127bb0be85ab2cf031c68a08d3199f1"
+        },
+        {
+            "patient_id": "BRATS_246",
+            "filename": "BRATS_246.npz",
+            "split": "train",
+            "size_bytes": 10131358,
+            "sha256": "6dbf59e472581fec660dd447ae7c20fb433a9517c9f6276d283e770067524783"
+        },
+        {
+            "patient_id": "BRATS_247",
+            "filename": "BRATS_247.npz",
+            "split": "validation",
+            "size_bytes": 10368720,
+            "sha256": "0c656a0630b805345d24dc17e036e655c420230e63a77fae6b4cdd9620fd82e9"
+        },
+        {
+            "patient_id": "BRATS_248",
+            "filename": "BRATS_248.npz",
+            "split": "train",
+            "size_bytes": 11671534,
+            "sha256": "cf67f08362c61842df493d973b2a1636ecc23db6bba44423e33bb6f8efd30373"
+        },
+        {
+            "patient_id": "BRATS_249",
+            "filename": "BRATS_249.npz",
+            "split": "train",
+            "size_bytes": 10119989,
+            "sha256": "394e59ec6cb164eac7bbdaa84b98b211057003dc8168a46cfadb236d2b6f2695"
+        },
+        {
+            "patient_id": "BRATS_250",
+            "filename": "BRATS_250.npz",
+            "split": "validation",
+            "size_bytes": 10784681,
+            "sha256": "4115d43284aa995b279be3022b08e30ed014dd6705b4c6d16f4ea0c997f996a5"
+        },
+        {
+            "patient_id": "BRATS_251",
+            "filename": "BRATS_251.npz",
+            "split": "train",
+            "size_bytes": 10154828,
+            "sha256": "f31f6387caf7cfd6a2074721581fee07a1e300ef1f1dfd398f369ded1edbc26f"
+        },
+        {
+            "patient_id": "BRATS_252",
+            "filename": "BRATS_252.npz",
+            "split": "validation",
+            "size_bytes": 8044933,
+            "sha256": "2f0c1bcf7a75f796719fb3f8229a39a3b011c60005faf761a88cce663f6c1e00"
+        },
+        {
+            "patient_id": "BRATS_253",
+            "filename": "BRATS_253.npz",
+            "split": "train",
+            "size_bytes": 8538593,
+            "sha256": "504a08bb27eb0b866fe6820f9fd070b8faec11f74e5ac5893289afc9d1e331c4"
+        },
+        {
+            "patient_id": "BRATS_254",
+            "filename": "BRATS_254.npz",
+            "split": "train",
+            "size_bytes": 9197444,
+            "sha256": "bd9900aae8a3198f52f4dcb16ad8207abff1ea707a96259d9561f82541aef223"
+        },
+        {
+            "patient_id": "BRATS_255",
+            "filename": "BRATS_255.npz",
+            "split": "train",
+            "size_bytes": 10631895,
+            "sha256": "e8bceba82a9f5cfadf7c237847777247c0d92150c7f6ec3f441598730e658f6f"
+        },
+        {
+            "patient_id": "BRATS_256",
+            "filename": "BRATS_256.npz",
+            "split": "train",
+            "size_bytes": 9324034,
+            "sha256": "73c558c952a39b7725b63dac157441967250dac41a0be71a9899a00c0b11dd7e"
+        },
+        {
+            "patient_id": "BRATS_257",
+            "filename": "BRATS_257.npz",
+            "split": "train",
+            "size_bytes": 9648579,
+            "sha256": "39a6482a79e55b3ed5a4e4bb9836c789ac37aa70ab88641fab077853cba42980"
+        },
+        {
+            "patient_id": "BRATS_258",
+            "filename": "BRATS_258.npz",
+            "split": "train",
+            "size_bytes": 7554100,
+            "sha256": "91fe48bc2b5ea032509c39cee4156c3dfbdbbfa81d23dc6cf1cdbdda59e35b74"
+        },
+        {
+            "patient_id": "BRATS_259",
+            "filename": "BRATS_259.npz",
+            "split": "train",
+            "size_bytes": 9962531,
+            "sha256": "d2f5cda3fefa07fbc2bbc39bd27b69bfe2a00cc1bb2ca0a603f8cb559802993a"
+        },
+        {
+            "patient_id": "BRATS_260",
+            "filename": "BRATS_260.npz",
+            "split": "train",
+            "size_bytes": 9883360,
+            "sha256": "eb925489ab339c1024dc6710f24c165ddc1af4a2c859c0e7b8ba3c0ac1d6d2cd"
+        },
+        {
+            "patient_id": "BRATS_261",
+            "filename": "BRATS_261.npz",
+            "split": "train",
+            "size_bytes": 11382147,
+            "sha256": "ff1eb0495bbb0bfe9f3b16bbe05a1b19fa1f955878353b992ec4a926a5c21b6e"
+        },
+        {
+            "patient_id": "BRATS_262",
+            "filename": "BRATS_262.npz",
+            "split": "train",
+            "size_bytes": 10431854,
+            "sha256": "f4125fa8e161a68bd8bd9f4e604645c65a768aa3aea23db36120b9b8425cbf6f"
+        },
+        {
+            "patient_id": "BRATS_263",
+            "filename": "BRATS_263.npz",
+            "split": "train",
+            "size_bytes": 9282978,
+            "sha256": "5be33cc982862ba8715390d5a82441d00f3b13ce95ce2382d15d785d72f5e4fb"
+        },
+        {
+            "patient_id": "BRATS_264",
+            "filename": "BRATS_264.npz",
+            "split": "validation",
+            "size_bytes": 8354345,
+            "sha256": "ee0426af6f243f74423f5fd6e5d9359e1ff16f3b3a433aebfe84a13cc06d2b2b"
+        },
+        {
+            "patient_id": "BRATS_265",
+            "filename": "BRATS_265.npz",
+            "split": "train",
+            "size_bytes": 9565992,
+            "sha256": "b4c46bdf712934bf2c2cff8a94a0588167b8b32c65aef60d7b8673584b12d647"
+        },
+        {
+            "patient_id": "BRATS_266",
+            "filename": "BRATS_266.npz",
+            "split": "train",
+            "size_bytes": 11319252,
+            "sha256": "6e4c6fbe42ae0e4c18ec48cc7a6c020543a9db6b062911e022c47c93d55e84a4"
+        },
+        {
+            "patient_id": "BRATS_267",
+            "filename": "BRATS_267.npz",
+            "split": "validation",
+            "size_bytes": 9567361,
+            "sha256": "34ceab2cb7525b627ee238fb93b0fd590fde8885f69b2f9fb5e875c672f5e469"
+        },
+        {
+            "patient_id": "BRATS_268",
+            "filename": "BRATS_268.npz",
+            "split": "train",
+            "size_bytes": 10936411,
+            "sha256": "923cbbc0d26d3ede7a18e8bda9a63737451e4ceea1f390f7c815fd21dde86126"
+        },
+        {
+            "patient_id": "BRATS_269",
+            "filename": "BRATS_269.npz",
+            "split": "train",
+            "size_bytes": 10680600,
+            "sha256": "1b1348ac3b470d8d4bda61b5c480625725974356014594766e1cf34acd955e6c"
+        },
+        {
+            "patient_id": "BRATS_270",
+            "filename": "BRATS_270.npz",
+            "split": "validation",
+            "size_bytes": 8642289,
+            "sha256": "4aad0b64c6cb83cf989fe5d19ef96424bd7fbf1f52ec6d29e85571488ea2d0f8"
+        },
+        {
+            "patient_id": "BRATS_271",
+            "filename": "BRATS_271.npz",
+            "split": "train",
+            "size_bytes": 10049377,
+            "sha256": "b512edda9a186d7e9b6fc8396e34ea88e82a825f75e89b45ea650ea92d61a1d3"
+        },
+        {
+            "patient_id": "BRATS_272",
+            "filename": "BRATS_272.npz",
+            "split": "train",
+            "size_bytes": 8974414,
+            "sha256": "97c5dc692f052e694c8b149774a545d829ec8e6aef23ded037fcb0069d0c616c"
+        },
+        {
+            "patient_id": "BRATS_273",
+            "filename": "BRATS_273.npz",
+            "split": "train",
+            "size_bytes": 8087688,
+            "sha256": "8f148bf7a0be1060aae8799815dad49e334aae4fa7c96a14eaebaa9d6c676740"
+        },
+        {
+            "patient_id": "BRATS_274",
+            "filename": "BRATS_274.npz",
+            "split": "train",
+            "size_bytes": 11288026,
+            "sha256": "04ccdd82337abaa2919e86a1bf29fbf2f5d938eb4cf1ce54702067e27e8da92f"
+        },
+        {
+            "patient_id": "BRATS_279",
+            "filename": "BRATS_279.npz",
+            "split": "train",
+            "size_bytes": 11818000,
+            "sha256": "93d538641f639613616ebeb35184e5526270311ed110864c324dcb45bd8e3eda"
+        },
+        {
+            "patient_id": "BRATS_295",
+            "filename": "BRATS_295.npz",
+            "split": "train",
+            "size_bytes": 9319596,
+            "sha256": "9db1ceea8b7a8e3a95f7436853fb0584c6fbdb0100ffce974872c1b94b1bd008"
+        },
+        {
+            "patient_id": "BRATS_296",
+            "filename": "BRATS_296.npz",
+            "split": "train",
+            "size_bytes": 10933000,
+            "sha256": "db7d89d635be0269a753f61420773bf14f5b69df797f48d7480e1c21e6159b03"
+        },
+        {
+            "patient_id": "BRATS_297",
+            "filename": "BRATS_297.npz",
+            "split": "train",
+            "size_bytes": 8761325,
+            "sha256": "774e1ce2ba54f1a6e5f299b98c2d2d49ce32855619c870a1dcaac975b82cee69"
+        },
+        {
+            "patient_id": "BRATS_298",
+            "filename": "BRATS_298.npz",
+            "split": "train",
+            "size_bytes": 10316992,
+            "sha256": "6596adca25ea6dd3ea6739e6237a6adca8511da363e6f75c03cc1a2dc7278dcc"
+        },
+        {
+            "patient_id": "BRATS_299",
+            "filename": "BRATS_299.npz",
+            "split": "train",
+            "size_bytes": 10096770,
+            "sha256": "7ec18cf962e8c118f7f8f41b39c08b3f9fd9f197997edb00f8df504f1a774d7d"
+        },
+        {
+            "patient_id": "BRATS_300",
+            "filename": "BRATS_300.npz",
+            "split": "train",
+            "size_bytes": 10176821,
+            "sha256": "284111da74b32075474eef16fa9614fea7e0613427d3a6bcccf6d095ffb62a54"
+        },
+        {
+            "patient_id": "BRATS_301",
+            "filename": "BRATS_301.npz",
+            "split": "validation",
+            "size_bytes": 9655979,
+            "sha256": "a3cda69069a4d28f20ee1597e9e1604ac0d198c8b2c7a19e4ddf6ebebf04410d"
+        },
+        {
+            "patient_id": "BRATS_302",
+            "filename": "BRATS_302.npz",
+            "split": "train",
+            "size_bytes": 10981278,
+            "sha256": "3c0e5c354eef3c10f34a538853f0018306d37825d07acd89e6d2eec796052e7b"
+        },
+        {
+            "patient_id": "BRATS_303",
+            "filename": "BRATS_303.npz",
+            "split": "train",
+            "size_bytes": 9269937,
+            "sha256": "3062a18608e8875237499308cd1261fa2ea7fabf00e3afba3a6146dacf4eed5f"
+        },
+        {
+            "patient_id": "BRATS_304",
+            "filename": "BRATS_304.npz",
+            "split": "train",
+            "size_bytes": 9082239,
+            "sha256": "78205c0bf4520c551e30b890cb7b6048e3035a5aca48d033ddf729080244cb98"
+        },
+        {
+            "patient_id": "BRATS_305",
+            "filename": "BRATS_305.npz",
+            "split": "train",
+            "size_bytes": 11478406,
+            "sha256": "ba7fe14b1738fd77c623fa83af9d45b4398320bbba72f1c999924361aab64094"
+        },
+        {
+            "patient_id": "BRATS_306",
+            "filename": "BRATS_306.npz",
+            "split": "train",
+            "size_bytes": 11641025,
+            "sha256": "b4fafa52d8dacf217b92d2a4b580e86e11b61ab2ac8546ebfc34b75537c26f9d"
+        },
+        {
+            "patient_id": "BRATS_307",
+            "filename": "BRATS_307.npz",
+            "split": "train",
+            "size_bytes": 10247731,
+            "sha256": "fb66561eb26f088ae4bcd048cb71869a2cdf3435d1720d4902b6b8c8c2296329"
+        },
+        {
+            "patient_id": "BRATS_308",
+            "filename": "BRATS_308.npz",
+            "split": "train",
+            "size_bytes": 11983347,
+            "sha256": "7081a6adcc717101cb7a17addf1a48416b369af38117909c3115f0f7b2c06f9f"
+        },
+        {
+            "patient_id": "BRATS_309",
+            "filename": "BRATS_309.npz",
+            "split": "train",
+            "size_bytes": 11449591,
+            "sha256": "bf94127100444df560b2d2432a3d03c169f3040446f9035861ebecd8daa9ee46"
+        },
+        {
+            "patient_id": "BRATS_310",
+            "filename": "BRATS_310.npz",
+            "split": "train",
+            "size_bytes": 10370482,
+            "sha256": "ac92093f1cedaaeab8c65dcbe633074060a0d5c5c5e33ed0a1b773ae845b296f"
+        },
+        {
+            "patient_id": "BRATS_311",
+            "filename": "BRATS_311.npz",
+            "split": "train",
+            "size_bytes": 10962753,
+            "sha256": "ac1a4f9cca6bec08c2da206168daedb063c638169aed03ca5c094317fb056c2a"
+        },
+        {
+            "patient_id": "BRATS_312",
+            "filename": "BRATS_312.npz",
+            "split": "train",
+            "size_bytes": 9221302,
+            "sha256": "256cf1ae852b2360295cc78aed0802261afda554fa60f83f3c3cfe591020387d"
+        },
+        {
+            "patient_id": "BRATS_313",
+            "filename": "BRATS_313.npz",
+            "split": "train",
+            "size_bytes": 9195946,
+            "sha256": "0cba9aef48d566257e112bbc447bb24e19d03612cd9432476ccdf659b39d8286"
+        },
+        {
+            "patient_id": "BRATS_314",
+            "filename": "BRATS_314.npz",
+            "split": "train",
+            "size_bytes": 11102572,
+            "sha256": "088daf829b3c7773e1fae8bb6e2f573cedc5a6b18c78f175b474843a5598ff07"
+        },
+        {
+            "patient_id": "BRATS_315",
+            "filename": "BRATS_315.npz",
+            "split": "validation",
+            "size_bytes": 8744168,
+            "sha256": "c0dc0144ae8ee6014a280285fe1b5ab6975eaea2fc6e36477358e6547563a889"
+        },
+        {
+            "patient_id": "BRATS_316",
+            "filename": "BRATS_316.npz",
+            "split": "train",
+            "size_bytes": 10677812,
+            "sha256": "446c1db97a53d626e580d715adc8f5f405dacb0f776cbf249f4afa45c78cabf2"
+        },
+        {
+            "patient_id": "BRATS_317",
+            "filename": "BRATS_317.npz",
+            "split": "train",
+            "size_bytes": 9162652,
+            "sha256": "ed245c8280d484bfec9317026e78d8dc4fe617e79ca9fb11f8d32afc003fcf3f"
+        },
+        {
+            "patient_id": "BRATS_318",
+            "filename": "BRATS_318.npz",
+            "split": "validation",
+            "size_bytes": 11471559,
+            "sha256": "02655bd25e61ba9d5e1f6f5702cf9d1e5b7bcabb2257e39e69a1b7d51d132a04"
+        },
+        {
+            "patient_id": "BRATS_319",
+            "filename": "BRATS_319.npz",
+            "split": "train",
+            "size_bytes": 8667654,
+            "sha256": "d97b4565843460a58c9cc3caa5c31cdc8eb3c3352f01933d4cecf906312f511a"
+        },
+        {
+            "patient_id": "BRATS_320",
+            "filename": "BRATS_320.npz",
+            "split": "train",
+            "size_bytes": 12307672,
+            "sha256": "ec1b952d816c30f30799aa29fafa112c5e37aa113ce74bbbcdfdf457a5ac41d3"
+        },
+        {
+            "patient_id": "BRATS_321",
+            "filename": "BRATS_321.npz",
+            "split": "train",
+            "size_bytes": 10237004,
+            "sha256": "b1c31cffa5fb26308cb6461096bd83581768bff57b977cee2555024237d04082"
+        },
+        {
+            "patient_id": "BRATS_322",
+            "filename": "BRATS_322.npz",
+            "split": "train",
+            "size_bytes": 11342772,
+            "sha256": "0384655a1f8b26e98b1062b0941a196ee8a1a82032cb0620b40f98986083e2fc"
+        },
+        {
+            "patient_id": "BRATS_323",
+            "filename": "BRATS_323.npz",
+            "split": "train",
+            "size_bytes": 8483990,
+            "sha256": "52a54b4a86f366e282406887c59aa1c9f46933886443006d1953d8978195b5fa"
+        },
+        {
+            "patient_id": "BRATS_324",
+            "filename": "BRATS_324.npz",
+            "split": "train",
+            "size_bytes": 10828784,
+            "sha256": "caeccf3dda4f5193deaf3c57ff1b2e33f3c6e0837c142fdb45c45bf97ca86b55"
+        },
+        {
+            "patient_id": "BRATS_325",
+            "filename": "BRATS_325.npz",
+            "split": "train",
+            "size_bytes": 10966428,
+            "sha256": "b1c84949cc759eb04c861f8d7af935993aa7159f5d0f31c151640f042723d50f"
+        },
+        {
+            "patient_id": "BRATS_326",
+            "filename": "BRATS_326.npz",
+            "split": "train",
+            "size_bytes": 9323106,
+            "sha256": "5806b74616b610181d863ae1877a9a9427f3f9aa08b80ae56fa23ee75d42ffed"
+        },
+        {
+            "patient_id": "BRATS_327",
+            "filename": "BRATS_327.npz",
+            "split": "validation",
+            "size_bytes": 8798090,
+            "sha256": "92f06d32116d165025646efbdab717a7395cd587526f34b8c12c88be6b9de72f"
+        },
+        {
+            "patient_id": "BRATS_328",
+            "filename": "BRATS_328.npz",
+            "split": "train",
+            "size_bytes": 8888646,
+            "sha256": "14edf76b3821ab11a8dabae521d895dc28257ba4bf40f2fea754b94ad7a95360"
+        },
+        {
+            "patient_id": "BRATS_329",
+            "filename": "BRATS_329.npz",
+            "split": "validation",
+            "size_bytes": 11180296,
+            "sha256": "a6e16392ddc10182758179bf00f4cdd9bd0d3fe71901fb23bc20ac2fe2f5d7bd"
+        },
+        {
+            "patient_id": "BRATS_330",
+            "filename": "BRATS_330.npz",
+            "split": "train",
+            "size_bytes": 9600724,
+            "sha256": "e1a68e859258cc8c97487d90d3c213fc993ed32b9390e61bcbade81b6ab72fce"
+        },
+        {
+            "patient_id": "BRATS_331",
+            "filename": "BRATS_331.npz",
+            "split": "train",
+            "size_bytes": 9954107,
+            "sha256": "2b08c0e6755a9827cd5628c3989a1d5355adba4cbf4c70adcd2bc445d29ba4d2"
+        },
+        {
+            "patient_id": "BRATS_332",
+            "filename": "BRATS_332.npz",
+            "split": "train",
+            "size_bytes": 9772701,
+            "sha256": "5174971a055c776c96cd9145102bcaf3350d1d1dde86f2dc211decfbcf1efce8"
+        },
+        {
+            "patient_id": "BRATS_333",
+            "filename": "BRATS_333.npz",
+            "split": "train",
+            "size_bytes": 8770918,
+            "sha256": "77f5954dc692ff1dfb1704b9463d23f482503ce9a3107def7345c222830b2cd6"
+        },
+        {
+            "patient_id": "BRATS_334",
+            "filename": "BRATS_334.npz",
+            "split": "validation",
+            "size_bytes": 12136398,
+            "sha256": "f6ddb0bbcba4b1e07f0b56d5ea763872e6737d796cc54eda92bc7b6d7b57a64e"
+        },
+        {
+            "patient_id": "BRATS_335",
+            "filename": "BRATS_335.npz",
+            "split": "train",
+            "size_bytes": 11108738,
+            "sha256": "c7d20e9ed81755225fd4320362646a288f3a303faae625819d7ee029e53955e6"
+        },
+        {
+            "patient_id": "BRATS_336",
+            "filename": "BRATS_336.npz",
+            "split": "train",
+            "size_bytes": 10034144,
+            "sha256": "2d24f8d2186fbf6d10f1f67e7be4b2ce9d85c3da4332065d8a62dbd804ade7dd"
+        },
+        {
+            "patient_id": "BRATS_337",
+            "filename": "BRATS_337.npz",
+            "split": "train",
+            "size_bytes": 11269214,
+            "sha256": "0d50d0fd05850130292ea0035ba24c65a74565d16b4a16506a7d501211101e01"
+        },
+        {
+            "patient_id": "BRATS_338",
+            "filename": "BRATS_338.npz",
+            "split": "train",
+            "size_bytes": 10897127,
+            "sha256": "ddbf93c51eb9bb02af7db9ab436f899b833f948aa48b847704f57d7e8ac85563"
+        },
+        {
+            "patient_id": "BRATS_339",
+            "filename": "BRATS_339.npz",
+            "split": "train",
+            "size_bytes": 9720576,
+            "sha256": "f2af9a08145a842019f6d03ef53d4d751ac20becafa00b11a6ff3d6829951a08"
+        },
+        {
+            "patient_id": "BRATS_340",
+            "filename": "BRATS_340.npz",
+            "split": "train",
+            "size_bytes": 10724133,
+            "sha256": "e7e5057e0d0b2d272dde8d8ae4529ac4d6156f392ddb687481ee01268a7c1b15"
+        },
+        {
+            "patient_id": "BRATS_341",
+            "filename": "BRATS_341.npz",
+            "split": "train",
+            "size_bytes": 11455625,
+            "sha256": "f7481346ecf5a5868a2260f88568a1df9de6ebc29063b900d052638d8266f2d4"
+        },
+        {
+            "patient_id": "BRATS_342",
+            "filename": "BRATS_342.npz",
+            "split": "train",
+            "size_bytes": 10513002,
+            "sha256": "d5ed99279b0d31765ed58045264200a9caa497ac303e1bf96be08425b2b5d5c5"
+        },
+        {
+            "patient_id": "BRATS_343",
+            "filename": "BRATS_343.npz",
+            "split": "train",
+            "size_bytes": 11200089,
+            "sha256": "e3881a557ea0b27384aeaabe683eb9dcf3b8964b6d64122cfe056215c8bdbcbf"
+        },
+        {
+            "patient_id": "BRATS_344",
+            "filename": "BRATS_344.npz",
+            "split": "train",
+            "size_bytes": 11280596,
+            "sha256": "59ea68c053b54ff08831a50c541a08443ae7cca796c4bab5606c8562ba862dda"
+        },
+        {
+            "patient_id": "BRATS_345",
+            "filename": "BRATS_345.npz",
+            "split": "train",
+            "size_bytes": 9649392,
+            "sha256": "fffbbe54e98c12dd0b14964b960bac6685f5225351e1c744277833e55147686e"
+        },
+        {
+            "patient_id": "BRATS_346",
+            "filename": "BRATS_346.npz",
+            "split": "validation",
+            "size_bytes": 10029777,
+            "sha256": "9d0522034b6ca89247c6217b056954a736e52d9c2ea073bd72bdaea6fad71f30"
+        },
+        {
+            "patient_id": "BRATS_347",
+            "filename": "BRATS_347.npz",
+            "split": "train",
+            "size_bytes": 12023989,
+            "sha256": "7ba41344373c7cd539615d4b2e58418c5762140707402d26ce69e87bec82e8d3"
+        },
+        {
+            "patient_id": "BRATS_348",
+            "filename": "BRATS_348.npz",
+            "split": "train",
+            "size_bytes": 9586369,
+            "sha256": "a9d41d428bb3cdaef6afa2dcfb1696b77439f3982204a5ca0659540c694e171c"
+        },
+        {
+            "patient_id": "BRATS_349",
+            "filename": "BRATS_349.npz",
+            "split": "train",
+            "size_bytes": 11885737,
+            "sha256": "e29ca4cb75c774c1d9dd6c22f6185ea1fefa995ff4815ffaf0a98e41a4f01e05"
+        },
+        {
+            "patient_id": "BRATS_350",
+            "filename": "BRATS_350.npz",
+            "split": "train",
+            "size_bytes": 8240876,
+            "sha256": "cd06af45fd9e1c982bbdaae5162a737ee4d038ba35f694bcdcc1c783ba0d24f4"
+        },
+        {
+            "patient_id": "BRATS_351",
+            "filename": "BRATS_351.npz",
+            "split": "train",
+            "size_bytes": 7955622,
+            "sha256": "653d65ae0f4065bcc77bcfb88a7ea2d6ee03333ce1b84d2ad66e6ba982942c89"
+        },
+        {
+            "patient_id": "BRATS_352",
+            "filename": "BRATS_352.npz",
+            "split": "train",
+            "size_bytes": 10532263,
+            "sha256": "4279ec94289fc2627bf67ea4840e019c061f367ee7cb672125a114ae95d74da3"
+        },
+        {
+            "patient_id": "BRATS_353",
+            "filename": "BRATS_353.npz",
+            "split": "train",
+            "size_bytes": 9399770,
+            "sha256": "d51fed587aa1abad940a64e2f688338530a9fb84d252e5b41fe8e4497882ad5e"
+        },
+        {
+            "patient_id": "BRATS_354",
+            "filename": "BRATS_354.npz",
+            "split": "train",
+            "size_bytes": 9664445,
+            "sha256": "0341d6093e68c77310bf7ea7e3d52f7fe06ae7455184af43ecb9ebd4afff1369"
+        },
+        {
+            "patient_id": "BRATS_355",
+            "filename": "BRATS_355.npz",
+            "split": "validation",
+            "size_bytes": 10037093,
+            "sha256": "9fc9887a027e6fa8baf05b4cf9b2d20fd96f7d3cfe270267c923cb79c2d010d5"
+        },
+        {
+            "patient_id": "BRATS_356",
+            "filename": "BRATS_356.npz",
+            "split": "train",
+            "size_bytes": 9084220,
+            "sha256": "2cb35cd692d0a0ba2cf68a4140da0034b322f3057cb4911673ee7a759e004f8f"
+        },
+        {
+            "patient_id": "BRATS_357",
+            "filename": "BRATS_357.npz",
+            "split": "train",
+            "size_bytes": 10377095,
+            "sha256": "dee8db7817931144b72bcdd503d261454df20c5920a2894cb39f6b95bd605b12"
+        },
+        {
+            "patient_id": "BRATS_358",
+            "filename": "BRATS_358.npz",
+            "split": "train",
+            "size_bytes": 9166790,
+            "sha256": "529ce837fd93142a2c35d45d459682fe371ff723e136e7b0d8598f7b06d81830"
+        },
+        {
+            "patient_id": "BRATS_359",
+            "filename": "BRATS_359.npz",
+            "split": "train",
+            "size_bytes": 9321938,
+            "sha256": "7ec9bfe9486664c4cda62bf9ffcbac3b7653a030fa8fe6837710f3adba2821a7"
+        },
+        {
+            "patient_id": "BRATS_360",
+            "filename": "BRATS_360.npz",
+            "split": "train",
+            "size_bytes": 10278952,
+            "sha256": "c9e378894e6e715249c8f4a7045d3a29f7652490014c78e1714fb4c8603562b1"
+        },
+        {
+            "patient_id": "BRATS_361",
+            "filename": "BRATS_361.npz",
+            "split": "train",
+            "size_bytes": 10638330,
+            "sha256": "d8a0abea6a32fcbd3ed83fe5fde06566a6ecc78b0bd57d4e07558922e17944e1"
+        },
+        {
+            "patient_id": "BRATS_362",
+            "filename": "BRATS_362.npz",
+            "split": "train",
+            "size_bytes": 10479012,
+            "sha256": "1e1d4b0e345faa1feaecb1a099a1718bbf06c6833070e75c3bf58210ff94fc39"
+        },
+        {
+            "patient_id": "BRATS_363",
+            "filename": "BRATS_363.npz",
+            "split": "train",
+            "size_bytes": 9338481,
+            "sha256": "0ea2441f349ca7ecd47a3fc113fdd5f12a90590063b58295bdec56c92d267108"
+        },
+        {
+            "patient_id": "BRATS_364",
+            "filename": "BRATS_364.npz",
+            "split": "train",
+            "size_bytes": 11379093,
+            "sha256": "5032a452b68cb342dbb0e52d632f17106b214afd9a0439a661bcc0232aa4c15b"
+        },
+        {
+            "patient_id": "BRATS_365",
+            "filename": "BRATS_365.npz",
+            "split": "train",
+            "size_bytes": 10321055,
+            "sha256": "752e9bb5615784ee3616087aef6eb71aa5e880ae7149d2fbc1cb6e6f4003f216"
+        },
+        {
+            "patient_id": "BRATS_366",
+            "filename": "BRATS_366.npz",
+            "split": "validation",
+            "size_bytes": 9684871,
+            "sha256": "2f32ea874ccc013e5c580db0183a29e1ba9e6ecc6b829a1d2b188701ac8337b1"
+        },
+        {
+            "patient_id": "BRATS_367",
+            "filename": "BRATS_367.npz",
+            "split": "train",
+            "size_bytes": 10126852,
+            "sha256": "a8fb03b49c6c951e8f850f495b48a7c0fd32f18af02a9d1d9f03817aa812b54e"
+        },
+        {
+            "patient_id": "BRATS_368",
+            "filename": "BRATS_368.npz",
+            "split": "train",
+            "size_bytes": 10614750,
+            "sha256": "08ef60af3874183ed30db2a8fb889598fedd825b556db2269de01ddc9254a563"
+        },
+        {
+            "patient_id": "BRATS_369",
+            "filename": "BRATS_369.npz",
+            "split": "train",
+            "size_bytes": 11673632,
+            "sha256": "8eeeeddc9ce41c9cd0283f70f5796d496475bb945659afe7d83a934e9740268c"
+        },
+        {
+            "patient_id": "BRATS_370",
+            "filename": "BRATS_370.npz",
+            "split": "validation",
+            "size_bytes": 7859707,
+            "sha256": "acce129d1370531b77ac0a776b9c89db68da8edf437e068002932d9e6311e4be"
+        },
+        {
+            "patient_id": "BRATS_371",
+            "filename": "BRATS_371.npz",
+            "split": "train",
+            "size_bytes": 9004801,
+            "sha256": "6b2db0b3d21e9900065257bdf511dde9f4dced413a54b877db583d4713b6c985"
+        },
+        {
+            "patient_id": "BRATS_372",
+            "filename": "BRATS_372.npz",
+            "split": "train",
+            "size_bytes": 10478930,
+            "sha256": "c28e2c03bdde23707a3bfb866f0126600c91f1b938334fb7ba025725f9fc4cf1"
+        },
+        {
+            "patient_id": "BRATS_373",
+            "filename": "BRATS_373.npz",
+            "split": "train",
+            "size_bytes": 9555002,
+            "sha256": "f103b9aefce1bb524b4d96dd79ae8a4aaa8c807b721675c5810fcbeab6274604"
+        },
+        {
+            "patient_id": "BRATS_374",
+            "filename": "BRATS_374.npz",
+            "split": "train",
+            "size_bytes": 9290807,
+            "sha256": "d4078ee249d4ff45d22e6c37f351e3c1142259c21f1e80995d27491e5379d441"
+        },
+        {
+            "patient_id": "BRATS_375",
+            "filename": "BRATS_375.npz",
+            "split": "train",
+            "size_bytes": 10779231,
+            "sha256": "0f1c6e46a49b2d935aef35220cd426eecbf14015546df6ad1e1fbb1e3c5dbb51"
+        },
+        {
+            "patient_id": "BRATS_376",
+            "filename": "BRATS_376.npz",
+            "split": "validation",
+            "size_bytes": 10168112,
+            "sha256": "4d864551f95a561e5d66a649f0c6f287c9a84dafcb5f652e705180a0a5275ee6"
+        },
+        {
+            "patient_id": "BRATS_377",
+            "filename": "BRATS_377.npz",
+            "split": "train",
+            "size_bytes": 10785464,
+            "sha256": "fc7e81826771827e0f7370807135e7260ee34c35011b86fdbaa19f31bc3f301f"
+        },
+        {
+            "patient_id": "BRATS_378",
+            "filename": "BRATS_378.npz",
+            "split": "train",
+            "size_bytes": 10703761,
+            "sha256": "74960b60c85125ef9d78c717d60ab777693accd6281aa7ef75893229f81caa55"
+        },
+        {
+            "patient_id": "BRATS_379",
+            "filename": "BRATS_379.npz",
+            "split": "train",
+            "size_bytes": 11028733,
+            "sha256": "42eb1a459f045fa0383babc62e70e76ecda80e66b319cf3663e46924f0b4a571"
+        },
+        {
+            "patient_id": "BRATS_380",
+            "filename": "BRATS_380.npz",
+            "split": "train",
+            "size_bytes": 11545775,
+            "sha256": "3d280da21d05c934700cb9291b3511bc7b4e6fd92c2f49671bdde400d4753bb6"
+        },
+        {
+            "patient_id": "BRATS_381",
+            "filename": "BRATS_381.npz",
+            "split": "validation",
+            "size_bytes": 10522337,
+            "sha256": "dced4861ee0a9cc1c394db4c67a17e07e5566a2fd4bf0b84265e577c7d143ee4"
+        },
+        {
+            "patient_id": "BRATS_382",
+            "filename": "BRATS_382.npz",
+            "split": "train",
+            "size_bytes": 10787347,
+            "sha256": "2a87fbbbab372eeafa95d53a16870090adc87fbad1557384f9411683c3e60042"
+        },
+        {
+            "patient_id": "BRATS_383",
+            "filename": "BRATS_383.npz",
+            "split": "train",
+            "size_bytes": 9671442,
+            "sha256": "0afa7b89b4871cf3adcce12c8b7ba026187af270c7e55bcaf9aee64d83604180"
+        },
+        {
+            "patient_id": "BRATS_384",
+            "filename": "BRATS_384.npz",
+            "split": "validation",
+            "size_bytes": 9309022,
+            "sha256": "f6b2b4df9462c0dbb3c6f4d5ade36d07d85063b519f02982e39830d36bfde34e"
+        },
+        {
+            "patient_id": "BRATS_385",
+            "filename": "BRATS_385.npz",
+            "split": "train",
+            "size_bytes": 8263341,
+            "sha256": "1b910294d3d391c0bae3ed4e3befa49ce60ffba5f98d9649817ef9321811269e"
+        },
+        {
+            "patient_id": "BRATS_386",
+            "filename": "BRATS_386.npz",
+            "split": "train",
+            "size_bytes": 10726367,
+            "sha256": "0e9a72629f767616622277f648317e83e1e8d6ece904eede71e418d02bee5b91"
+        },
+        {
+            "patient_id": "BRATS_387",
+            "filename": "BRATS_387.npz",
+            "split": "train",
+            "size_bytes": 9309273,
+            "sha256": "9b0cee641919e120a82cbf028e886754aed715efe1cb44c320a39bf95ccbb6ac"
+        },
+        {
+            "patient_id": "BRATS_388",
+            "filename": "BRATS_388.npz",
+            "split": "train",
+            "size_bytes": 7667566,
+            "sha256": "a161b50dcc0a3d3fe90810305803042b320598bfb58f41e539eed7e21161bb3f"
+        },
+        {
+            "patient_id": "BRATS_389",
+            "filename": "BRATS_389.npz",
+            "split": "train",
+            "size_bytes": 11063343,
+            "sha256": "3afd1ab195438a346a2a1ed6247b8d9e60c9f60b75a44f2c47a9ef2eefefcfa4"
+        },
+        {
+            "patient_id": "BRATS_390",
+            "filename": "BRATS_390.npz",
+            "split": "train",
+            "size_bytes": 8874467,
+            "sha256": "3baf3b304f8bdd4b769ad2811550a60ab53370b30dc5d5f917699cec8fbf1387"
+        },
+        {
+            "patient_id": "BRATS_391",
+            "filename": "BRATS_391.npz",
+            "split": "train",
+            "size_bytes": 10004291,
+            "sha256": "b6a7601622015e23febace521c746a499e594214441f6b2fa6e1fb83e738ccad"
+        },
+        {
+            "patient_id": "BRATS_392",
+            "filename": "BRATS_392.npz",
+            "split": "train",
+            "size_bytes": 9022728,
+            "sha256": "074b2d2b6229d34f96954886b0395a6de91cca1787e9f1ae534636963a2a25a7"
+        },
+        {
+            "patient_id": "BRATS_393",
+            "filename": "BRATS_393.npz",
+            "split": "train",
+            "size_bytes": 9481982,
+            "sha256": "1f0d65cd0eb346bf77642c8570d7878ca885357768e011ae9890aa3592f79144"
+        },
+        {
+            "patient_id": "BRATS_394",
+            "filename": "BRATS_394.npz",
+            "split": "train",
+            "size_bytes": 10165585,
+            "sha256": "793890e3e6f52c18bb4d1b0997d7ab3b4e64f7d256f667ae5877e7443d885786"
+        },
+        {
+            "patient_id": "BRATS_395",
+            "filename": "BRATS_395.npz",
+            "split": "validation",
+            "size_bytes": 9087944,
+            "sha256": "3ff79ea50719c7806de48dc9c8c6e901a4e8c6def1ce0f843d0a3d137168fa93"
+        },
+        {
+            "patient_id": "BRATS_396",
+            "filename": "BRATS_396.npz",
+            "split": "train",
+            "size_bytes": 8632496,
+            "sha256": "d64f9d26189f2d3cebc5949d7c802053256cea88424e1dc2f6e32a0bda5b942f"
+        },
+        {
+            "patient_id": "BRATS_397",
+            "filename": "BRATS_397.npz",
+            "split": "train",
+            "size_bytes": 9956141,
+            "sha256": "d509041ecb72edd0e9de957b47747e17dc066890219ef8411df5b896cd1268f1"
+        },
+        {
+            "patient_id": "BRATS_398",
+            "filename": "BRATS_398.npz",
+            "split": "train",
+            "size_bytes": 10279442,
+            "sha256": "58b1562415fadc0c19787e1e64f545aa2dd010dd0589da80b0988ca796f52959"
+        },
+        {
+            "patient_id": "BRATS_399",
+            "filename": "BRATS_399.npz",
+            "split": "train",
+            "size_bytes": 10318791,
+            "sha256": "85aa596329f94d8e1c22739c47b1c06f26dddf3acbed4e29c61669e37eccb0bf"
+        },
+        {
+            "patient_id": "BRATS_400",
+            "filename": "BRATS_400.npz",
+            "split": "train",
+            "size_bytes": 12572321,
+            "sha256": "b9a309af03fea33d93b3a258129e49bc9d21db6457a9fcf8d399b953c526af2a"
+        },
+        {
+            "patient_id": "BRATS_401",
+            "filename": "BRATS_401.npz",
+            "split": "train",
+            "size_bytes": 9276443,
+            "sha256": "2c4f5fe84f4400a04618eff0b1b20caef7033647f880783d2bf883eec65a44a6"
+        },
+        {
+            "patient_id": "BRATS_402",
+            "filename": "BRATS_402.npz",
+            "split": "validation",
+            "size_bytes": 10272630,
+            "sha256": "625ee43e1c2471cc58921be064c5a196f539963fb3be31c02abf0a60820d9061"
+        },
+        {
+            "patient_id": "BRATS_403",
+            "filename": "BRATS_403.npz",
+            "split": "train",
+            "size_bytes": 9868718,
+            "sha256": "327e1cd6ad3de7a736bfa44fcf7074ac9c31b864b702de44cf9b1ebc886c996a"
+        },
+        {
+            "patient_id": "BRATS_404",
+            "filename": "BRATS_404.npz",
+            "split": "train",
+            "size_bytes": 10216477,
+            "sha256": "36f78056a0262aad82c9896d93cdfa762cc3b39c24dc7f07010bb0d9f61851f6"
+        },
+        {
+            "patient_id": "BRATS_405",
+            "filename": "BRATS_405.npz",
+            "split": "train",
+            "size_bytes": 10374145,
+            "sha256": "6942b29d51e268b04052cc9e5ddefedee29bcae8974b4ad189c1fb1244940fc3"
+        },
+        {
+            "patient_id": "BRATS_406",
+            "filename": "BRATS_406.npz",
+            "split": "train",
+            "size_bytes": 8817535,
+            "sha256": "7fd55706f9390421ebd1d9aae1163569206554676c9ea45a7220051240af9c98"
+        },
+        {
+            "patient_id": "BRATS_407",
+            "filename": "BRATS_407.npz",
+            "split": "train",
+            "size_bytes": 8313141,
+            "sha256": "f885524768d44601728f0047dc6e0fbc729152caac598d84e7de867dd20481d4"
+        },
+        {
+            "patient_id": "BRATS_408",
+            "filename": "BRATS_408.npz",
+            "split": "train",
+            "size_bytes": 10831967,
+            "sha256": "96fea0f51f1a82c9efba5cdc798b81ca71fb00d1e7ff6e8ba957aac04efb4b98"
+        },
+        {
+            "patient_id": "BRATS_409",
+            "filename": "BRATS_409.npz",
+            "split": "train",
+            "size_bytes": 9234442,
+            "sha256": "fb317c03aca2fa6258881c2e7f796516d9a21ca75f0b03870479adbd360ca564"
+        },
+        {
+            "patient_id": "BRATS_410",
+            "filename": "BRATS_410.npz",
+            "split": "train",
+            "size_bytes": 10690196,
+            "sha256": "2e23e39542115d2d31056c804b796285eb2921c8897cf3eedbeb066cc0ca41c4"
+        },
+        {
+            "patient_id": "BRATS_411",
+            "filename": "BRATS_411.npz",
+            "split": "train",
+            "size_bytes": 9417780,
+            "sha256": "99916820a4da93f6ce2b4dfe76c5e37b7e9ac7d460d3dc482128b386bf4a187c"
+        },
+        {
+            "patient_id": "BRATS_412",
+            "filename": "BRATS_412.npz",
+            "split": "validation",
+            "size_bytes": 11132099,
+            "sha256": "1a38e033b0a976516bb65f9d5449ea2fd2a77792545b4aa7ee51668d8565abf2"
+        },
+        {
+            "patient_id": "BRATS_413",
+            "filename": "BRATS_413.npz",
+            "split": "train",
+            "size_bytes": 11462364,
+            "sha256": "726388a3add434065901d0a2ee36ee4d8a0616c46e41700454129751e8cfee2c"
+        },
+        {
+            "patient_id": "BRATS_414",
+            "filename": "BRATS_414.npz",
+            "split": "train",
+            "size_bytes": 9732775,
+            "sha256": "822ceec66c76ed04300527e39f88b8565339f1aaf6fef2f9fb2a8054c4ccf5a9"
+        },
+        {
+            "patient_id": "BRATS_415",
+            "filename": "BRATS_415.npz",
+            "split": "train",
+            "size_bytes": 8226143,
+            "sha256": "872330548f92c7337583b6a452ee64dcd4b2047bb074958c81e85c579317917d"
+        },
+        {
+            "patient_id": "BRATS_416",
+            "filename": "BRATS_416.npz",
+            "split": "train",
+            "size_bytes": 9986936,
+            "sha256": "453e3622d203360b9376843ac8fda186bb70672b0880360339e4eae34b23c25a"
+        },
+        {
+            "patient_id": "BRATS_417",
+            "filename": "BRATS_417.npz",
+            "split": "train",
+            "size_bytes": 9984927,
+            "sha256": "611fc07a4b80e484af22d7edc2ac71c0c17ef340817c299bc0a5fb3c4358d879"
+        },
+        {
+            "patient_id": "BRATS_418",
+            "filename": "BRATS_418.npz",
+            "split": "train",
+            "size_bytes": 9516613,
+            "sha256": "95bedb3bcade00d315a838e51439dab97819588fb24c73d5e9f6e61ac2ffbd75"
+        },
+        {
+            "patient_id": "BRATS_419",
+            "filename": "BRATS_419.npz",
+            "split": "train",
+            "size_bytes": 8671508,
+            "sha256": "1227b59b6b35de7c91eeba28763c3887233fc6f240c3c8e051ded9ac888d78ef"
+        },
+        {
+            "patient_id": "BRATS_420",
+            "filename": "BRATS_420.npz",
+            "split": "train",
+            "size_bytes": 11704410,
+            "sha256": "86ab518611f9611d5a00d80341b45ac71a2eae573c980599dd8d450ebafc1ed5"
+        },
+        {
+            "patient_id": "BRATS_421",
+            "filename": "BRATS_421.npz",
+            "split": "train",
+            "size_bytes": 9875710,
+            "sha256": "d3b973f199b0aeecf457117400dad3004f2314b871d46a54562d665ef8c4eec6"
+        },
+        {
+            "patient_id": "BRATS_422",
+            "filename": "BRATS_422.npz",
+            "split": "train",
+            "size_bytes": 10650313,
+            "sha256": "d8739a20813012bae345a2dd801442b2a808289686aad98f5354a97e0a90382b"
+        },
+        {
+            "patient_id": "BRATS_423",
+            "filename": "BRATS_423.npz",
+            "split": "validation",
+            "size_bytes": 10506169,
+            "sha256": "5dc9f800dd8b4ce4d742795943af2360111e206dd5e3f6b329958abb38a2c690"
+        },
+        {
+            "patient_id": "BRATS_424",
+            "filename": "BRATS_424.npz",
+            "split": "train",
+            "size_bytes": 11195106,
+            "sha256": "fee0c8e5829bb1051c06257f4a11a30e9c4aff666dac991e992719585afef1ae"
+        },
+        {
+            "patient_id": "BRATS_425",
+            "filename": "BRATS_425.npz",
+            "split": "validation",
+            "size_bytes": 7455623,
+            "sha256": "153beebf86b0eacdfe94f0cfb114be14c9577d084d66297f8faf0c35a195b162"
+        },
+        {
+            "patient_id": "BRATS_426",
+            "filename": "BRATS_426.npz",
+            "split": "train",
+            "size_bytes": 9765467,
+            "sha256": "72e795ec1ff018ee4628e9c3d6040ba8969545497250d74e68ac7eedbe283d90"
+        },
+        {
+            "patient_id": "BRATS_427",
+            "filename": "BRATS_427.npz",
+            "split": "train",
+            "size_bytes": 10092357,
+            "sha256": "306bfa4346b569aec6917391cb468d79cbc5ece66271a92d3c2879c1999ecc05"
+        },
+        {
+            "patient_id": "BRATS_428",
+            "filename": "BRATS_428.npz",
+            "split": "train",
+            "size_bytes": 8620814,
+            "sha256": "ead88d3bc152479ba262358bfe3cb4d5a5c09f04ee855bbe5d525b1a0d52e466"
+        },
+        {
+            "patient_id": "BRATS_429",
+            "filename": "BRATS_429.npz",
+            "split": "train",
+            "size_bytes": 10259191,
+            "sha256": "c20bc79e180e202fdc7f13991f12baa341ad9de4c50ec9b71e6075f9d1097d8c"
+        },
+        {
+            "patient_id": "BRATS_430",
+            "filename": "BRATS_430.npz",
+            "split": "validation",
+            "size_bytes": 9237587,
+            "sha256": "56d725cfe6a0016ec3feb9c2d930a8b73a4869ac4cdb2936115ee141bd932753"
+        },
+        {
+            "patient_id": "BRATS_431",
+            "filename": "BRATS_431.npz",
+            "split": "train",
+            "size_bytes": 10397223,
+            "sha256": "187d28e963d3f3cb75062ebe0ad6e22f077499db95a45684f573c0633123af8b"
+        },
+        {
+            "patient_id": "BRATS_432",
+            "filename": "BRATS_432.npz",
+            "split": "train",
+            "size_bytes": 9318313,
+            "sha256": "d50e1b31558928f867902057374c962d736ad564318ea49d735c2ed40d0bbf68"
+        },
+        {
+            "patient_id": "BRATS_433",
+            "filename": "BRATS_433.npz",
+            "split": "train",
+            "size_bytes": 6435298,
+            "sha256": "c543cd12771eb00c89dfe1097b6c78b7b07de61343918c8c60d4e8e31fb872db"
+        },
+        {
+            "patient_id": "BRATS_434",
+            "filename": "BRATS_434.npz",
+            "split": "train",
+            "size_bytes": 9945193,
+            "sha256": "912647027f42e52c01766aa7cb14acc21aac94df524f5746f95317e8b4f89f20"
+        },
+        {
+            "patient_id": "BRATS_435",
+            "filename": "BRATS_435.npz",
+            "split": "train",
+            "size_bytes": 11629708,
+            "sha256": "5cef6f6d5543825fffa0b15c3b6c02e8bf2c5cfc7e3dc635fac74995a892fe6a"
+        },
+        {
+            "patient_id": "BRATS_436",
+            "filename": "BRATS_436.npz",
+            "split": "train",
+            "size_bytes": 9778361,
+            "sha256": "8e5ed4e6d2df2fc05f33f927a4f167ab79e3a9c28adfd08466db2c067b61f803"
+        },
+        {
+            "patient_id": "BRATS_437",
+            "filename": "BRATS_437.npz",
+            "split": "train",
+            "size_bytes": 9503195,
+            "sha256": "7bfb7328d1e346946fb0e76c12b37ad9d05907f6c6db7664b3b72c8b92cdbcd4"
+        },
+        {
+            "patient_id": "BRATS_438",
+            "filename": "BRATS_438.npz",
+            "split": "train",
+            "size_bytes": 9923974,
+            "sha256": "8fa9a9bc2141d75a035ddfb7290dacc23ece75f1735e6914cf57b07dbb9a3ad3"
+        },
+        {
+            "patient_id": "BRATS_439",
+            "filename": "BRATS_439.npz",
+            "split": "train",
+            "size_bytes": 10544295,
+            "sha256": "151ef8cc70fa8d5f64da063a1905be5e265caceb9e4a6b07daa8ffc8ca1b8485"
+        },
+        {
+            "patient_id": "BRATS_440",
+            "filename": "BRATS_440.npz",
+            "split": "train",
+            "size_bytes": 9208215,
+            "sha256": "97389dd4185fe88db1855628bac26221052c02dd03715ac8144500809bfed7a7"
+        },
+        {
+            "patient_id": "BRATS_441",
+            "filename": "BRATS_441.npz",
+            "split": "train",
+            "size_bytes": 10328179,
+            "sha256": "7eea254d276ec63dca20ca6e803b3c04f510db00928324afe5609ae105f88cdd"
+        },
+        {
+            "patient_id": "BRATS_442",
+            "filename": "BRATS_442.npz",
+            "split": "validation",
+            "size_bytes": 10125003,
+            "sha256": "45482728da079286e5740e3221cfc871923a7664f8e16c3ce7305aefd7e1ebe2"
+        },
+        {
+            "patient_id": "BRATS_443",
+            "filename": "BRATS_443.npz",
+            "split": "train",
+            "size_bytes": 8893606,
+            "sha256": "0fa3b30ff43b5360ad79c40effa5fcaf70788e8ecf15556105359646dbf8fdca"
+        },
+        {
+            "patient_id": "BRATS_444",
+            "filename": "BRATS_444.npz",
+            "split": "train",
+            "size_bytes": 9190099,
+            "sha256": "4fb3d03c0372c69a38506864831cf935bbe92780a50e00f4bca5b379be8fc2f8"
+        },
+        {
+            "patient_id": "BRATS_445",
+            "filename": "BRATS_445.npz",
+            "split": "train",
+            "size_bytes": 8634378,
+            "sha256": "45c91f863077eb72c88afee33c627d2a439c95c88afea4f322a675b45f939786"
+        },
+        {
+            "patient_id": "BRATS_446",
+            "filename": "BRATS_446.npz",
+            "split": "train",
+            "size_bytes": 10234423,
+            "sha256": "399206305715e9f43126ff6c7474f852fa91ec7d8dd8c1a5d226a3b97b8cd21f"
+        },
+        {
+            "patient_id": "BRATS_447",
+            "filename": "BRATS_447.npz",
+            "split": "train",
+            "size_bytes": 9136375,
+            "sha256": "a8f0bf0aa75efad1195567e6bc86d636c14bedc62ddeef892968a5b3f7ec0950"
+        },
+        {
+            "patient_id": "BRATS_448",
+            "filename": "BRATS_448.npz",
+            "split": "train",
+            "size_bytes": 10559052,
+            "sha256": "5d086d0c59c38688691fb4147687808f67d3dc4de6b180a30dd670092d905d41"
+        },
+        {
+            "patient_id": "BRATS_449",
+            "filename": "BRATS_449.npz",
+            "split": "train",
+            "size_bytes": 7670408,
+            "sha256": "8ada32277e31caab6a6015ea24070a3cd9c1f957546f1792d2820d23ea973dcb"
+        },
+        {
+            "patient_id": "BRATS_450",
+            "filename": "BRATS_450.npz",
+            "split": "train",
+            "size_bytes": 7706025,
+            "sha256": "07c8ba622b752a4bad7504bfb1e8c74d48954c72d1b914336de902f8b4f10b75"
+        },
+        {
+            "patient_id": "BRATS_451",
+            "filename": "BRATS_451.npz",
+            "split": "train",
+            "size_bytes": 8220757,
+            "sha256": "73cf2cd27644d40390838447fd7b5184bf64373434f1b608dd52193c141e824d"
+        },
+        {
+            "patient_id": "BRATS_452",
+            "filename": "BRATS_452.npz",
+            "split": "train",
+            "size_bytes": 9888163,
+            "sha256": "90ea5ccec90b49196792086b0edd7f9db769dbf3bc35a15dcc9e44bef9ab770f"
+        },
+        {
+            "patient_id": "BRATS_453",
+            "filename": "BRATS_453.npz",
+            "split": "train",
+            "size_bytes": 10280690,
+            "sha256": "2791affa70913acd02d1bd69c815210469d3ad7950a6a3ab80f084af1da1f5aa"
+        },
+        {
+            "patient_id": "BRATS_454",
+            "filename": "BRATS_454.npz",
+            "split": "train",
+            "size_bytes": 11360206,
+            "sha256": "d2cd60cd4ab6959caa6c5a723fff82e10693038cab2474d065fc3944bd484026"
+        },
+        {
+            "patient_id": "BRATS_455",
+            "filename": "BRATS_455.npz",
+            "split": "train",
+            "size_bytes": 9427644,
+            "sha256": "14308c2d21534fa51f8347d414fdfa2e2d87e67f45f24b0851d6ab96ce76c1e1"
+        },
+        {
+            "patient_id": "BRATS_456",
+            "filename": "BRATS_456.npz",
+            "split": "validation",
+            "size_bytes": 9975406,
+            "sha256": "db426d65b0ef8d4f36a7aadc6db000f469a46a55247bb80781abbb6386bdd1a5"
+        },
+        {
+            "patient_id": "BRATS_457",
+            "filename": "BRATS_457.npz",
+            "split": "train",
+            "size_bytes": 10467995,
+            "sha256": "7400413d9c831fa7ee5227d48616da99fef554ce5332b426f5a63b912f46c13e"
+        },
+        {
+            "patient_id": "BRATS_458",
+            "filename": "BRATS_458.npz",
+            "split": "train",
+            "size_bytes": 9694469,
+            "sha256": "9c50946940ed074dc3c6c0e792f1c9273eb1820051164c70e2ca52d2c3fe33a9"
+        },
+        {
+            "patient_id": "BRATS_459",
+            "filename": "BRATS_459.npz",
+            "split": "train",
+            "size_bytes": 9472035,
+            "sha256": "7045e18614808d02ecad94dde3343356f39943fb4fd86b6df7f7df3ada28a2b5"
+        },
+        {
+            "patient_id": "BRATS_460",
+            "filename": "BRATS_460.npz",
+            "split": "train",
+            "size_bytes": 10918262,
+            "sha256": "5c5e6129feec05a6190f4a0cb9d1409ce0ccdfb8626a626d7165ad03f545d48d"
+        },
+        {
+            "patient_id": "BRATS_461",
+            "filename": "BRATS_461.npz",
+            "split": "validation",
+            "size_bytes": 8989795,
+            "sha256": "2cdfd8099f0967cf86ae7f7b6087c587f0cc80516e6da436631c16f21c71c7b9"
+        },
+        {
+            "patient_id": "BRATS_462",
+            "filename": "BRATS_462.npz",
+            "split": "train",
+            "size_bytes": 9385266,
+            "sha256": "9721d2017f2734d96c698848f978cf4877dc1aab7bc4a32769f2c0de905449a6"
+        },
+        {
+            "patient_id": "BRATS_463",
+            "filename": "BRATS_463.npz",
+            "split": "train",
+            "size_bytes": 9193147,
+            "sha256": "4652cf7033eb95fe31fe1019f08012b5402c6bbe17c583f0f890935e415fbcba"
+        },
+        {
+            "patient_id": "BRATS_464",
+            "filename": "BRATS_464.npz",
+            "split": "validation",
+            "size_bytes": 8359119,
+            "sha256": "208b9cfc37e75c4fe5fdf4212a4fc6f7ffa741b2a7533ce7fbedb6b7dae96b91"
+        },
+        {
+            "patient_id": "BRATS_465",
+            "filename": "BRATS_465.npz",
+            "split": "train",
+            "size_bytes": 9568519,
+            "sha256": "b4b79b386ff111ecb72907970d05279a8b5d8968d333324a742f694d6c90917f"
+        },
+        {
+            "patient_id": "BRATS_466",
+            "filename": "BRATS_466.npz",
+            "split": "train",
+            "size_bytes": 10140955,
+            "sha256": "132358af1444e715495f7323381ce943254593f972f76bad30d2bcc3e89fc410"
+        },
+        {
+            "patient_id": "BRATS_467",
+            "filename": "BRATS_467.npz",
+            "split": "train",
+            "size_bytes": 10155769,
+            "sha256": "0f1538718cd97020269dd50a52a13f91c34c4617ddad48987be79651c286da8d"
+        },
+        {
+            "patient_id": "BRATS_468",
+            "filename": "BRATS_468.npz",
+            "split": "train",
+            "size_bytes": 8065064,
+            "sha256": "05c64a768c8b2423568020c8232b8b016f0864f53757f358471567920204d6a4"
+        },
+        {
+            "patient_id": "BRATS_469",
+            "filename": "BRATS_469.npz",
+            "split": "train",
+            "size_bytes": 10612160,
+            "sha256": "a4163c4efe453ecd9ded852143753dc3fcf2fdd6694253a1a461539121a332c6"
+        },
+        {
+            "patient_id": "BRATS_470",
+            "filename": "BRATS_470.npz",
+            "split": "train",
+            "size_bytes": 9313461,
+            "sha256": "fe2798f4b31d861d485f46b6717cab35959b7ddfd69e8e696f9e47d5a06daa32"
+        },
+        {
+            "patient_id": "BRATS_471",
+            "filename": "BRATS_471.npz",
+            "split": "train",
+            "size_bytes": 11418092,
+            "sha256": "e6b2fadfeecd9adab6c6b050cb18a455cf79cd898d398697c47501e83a054d17"
+        },
+        {
+            "patient_id": "BRATS_472",
+            "filename": "BRATS_472.npz",
+            "split": "train",
+            "size_bytes": 9305572,
+            "sha256": "d792135fa10894a2d5fe35322f63ccabc262b51d81163b6043671f3eb5bbcd87"
+        },
+        {
+            "patient_id": "BRATS_473",
+            "filename": "BRATS_473.npz",
+            "split": "train",
+            "size_bytes": 8363168,
+            "sha256": "295016e7141893cb0389f0a8c4e9416ee2520f5387131e92583fe33d964794a5"
+        },
+        {
+            "patient_id": "BRATS_474",
+            "filename": "BRATS_474.npz",
+            "split": "train",
+            "size_bytes": 9595618,
+            "sha256": "7d6658f1f44d42026bb983793cd7e4e95086f63446a32fae58fe3063e31b9884"
+        },
+        {
+            "patient_id": "BRATS_475",
+            "filename": "BRATS_475.npz",
+            "split": "train",
+            "size_bytes": 11439460,
+            "sha256": "56d913184a855e6feb5697f008c7a6558c7d7e0e6984b59c6f71c16d7330c8db"
+        },
+        {
+            "patient_id": "BRATS_476",
+            "filename": "BRATS_476.npz",
+            "split": "validation",
+            "size_bytes": 9430196,
+            "sha256": "8fd3fb71a70ee9dc00d8282218de8b46c278986e5ffd5431e6be7f3f58c3a749"
+        },
+        {
+            "patient_id": "BRATS_477",
+            "filename": "BRATS_477.npz",
+            "split": "train",
+            "size_bytes": 10049792,
+            "sha256": "1f7f9e6bc7ecb2c016d13c9f917d24ac65bae22606ffb77b76684be39520cbab"
+        },
+        {
+            "patient_id": "BRATS_478",
+            "filename": "BRATS_478.npz",
+            "split": "train",
+            "size_bytes": 8103573,
+            "sha256": "d4800bb10f57f7ac2e21c21de53b0d366543e48dcda944dfb9e1b62550690f22"
+        },
+        {
+            "patient_id": "BRATS_479",
+            "filename": "BRATS_479.npz",
+            "split": "train",
+            "size_bytes": 11496905,
+            "sha256": "eee3ed5a4bbeceee92d60bc6aa593aeba9224f6babba31bb3dbdc89d95a40aed"
+        },
+        {
+            "patient_id": "BRATS_480",
+            "filename": "BRATS_480.npz",
+            "split": "train",
+            "size_bytes": 10032515,
+            "sha256": "3a9c70dcafdabbfaa3e5cb50272aa5bf9c7d7958a78850195410d17f590de781"
+        },
+        {
+            "patient_id": "BRATS_481",
+            "filename": "BRATS_481.npz",
+            "split": "train",
+            "size_bytes": 10411063,
+            "sha256": "d1a1d705d78785b546d3f01b179168e3eca142df9da0e553aef1b102fddc15a0"
+        },
+        {
+            "patient_id": "BRATS_482",
+            "filename": "BRATS_482.npz",
+            "split": "train",
+            "size_bytes": 10791094,
+            "sha256": "e17477668a03087226aa025d609b0405db4d3b5d7ae7db41cca5c5d2b38f05d2"
+        },
+        {
+            "patient_id": "BRATS_483",
+            "filename": "BRATS_483.npz",
+            "split": "train",
+            "size_bytes": 9925599,
+            "sha256": "1ed46da9786aa8e5f3331665fa79e3d24078b28f6158eaa1ad4a9d75b48f18a2"
+        },
+        {
+            "patient_id": "BRATS_484",
+            "filename": "BRATS_484.npz",
+            "split": "train",
+            "size_bytes": 10792124,
+            "sha256": "cc695b3d7a470cbe1e54b75002398cd6b999a417e795c1ebc731d467455821b7"
+        }
+    ]
+}

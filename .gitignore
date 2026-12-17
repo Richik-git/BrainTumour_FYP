@@ -77,6 +77,7 @@ results/
 # ==============================
 data/raw/
 data/processed/
+data/splits/
 
 # ==============================
 # Python Environment Files
@@ -91,3 +92,6 @@ data/processed/
 build/
 dist/
 *.egg-info/
+
+
+kaggle_packages/
